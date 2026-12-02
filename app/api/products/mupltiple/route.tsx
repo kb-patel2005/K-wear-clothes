@@ -5,6 +5,8 @@ import Product from "@/models/Product";
 import { getAuthenticatedUser } from "@/lib/auth";
 import connectDB from "@/lib/mongodb";
 
+export const dynamic = "force-dynamic";
+
 interface CartItem {
     productId: string;
     quantity: number;

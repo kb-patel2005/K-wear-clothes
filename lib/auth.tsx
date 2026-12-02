@@ -1,6 +1,8 @@
 import { SignJWT, jwtVerify } from "jose";
 import { cookies } from "next/headers";
 
+
+
 const secret = process.env.JWT_SECRET;
 
 const secretKey = new TextEncoder().encode(secret);
