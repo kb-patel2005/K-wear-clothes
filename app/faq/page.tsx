@@ -65,7 +65,7 @@ export const metadata: Metadata = {
 export default function page() {
   return (
     <>
-      <FAQSchema faqs={faqData} />
+      <FAQSchema />
       <FAQ />
       <Testimonials />
       <CTA />
