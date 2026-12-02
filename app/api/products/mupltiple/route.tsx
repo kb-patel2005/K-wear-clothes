@@ -1,21 +1,21 @@
-import { NextResponse } from "next/server";
+import { connection, NextResponse } from "next/server";
 import mongoose from "mongoose";
 import User from "@/models/User";
 import Product from "@/models/Product";
 import { getAuthenticatedUser } from "@/lib/auth";
 import connectDB from "@/lib/mongodb";
 
-export const dynamic = "force-dynamic";
-
 interface CartItem {
     productId: string;
     quantity: number;
-    variant: Record<string,string>;
+    variant: Record<string, string>;
     imageIdx: number;
 }
 
 export async function GET() {
     try {
+
+        await connection();
         const userId = await getAuthenticatedUser();
 
         if (!userId || !mongoose.isValidObjectId(userId)) {
@@ -49,7 +49,7 @@ export async function GET() {
         }
 
         // 2. Fetch all products in one query
-        const productIds = cart.map((item:CartItem) => item.productId);
+        const productIds = cart.map((item: CartItem) => item.productId);
 
         const products = await Product.find({
             _id: { $in: productIds },
@@ -66,7 +66,7 @@ export async function GET() {
         );
 
         // 4. Combine cart items with product details
-        const cartArray = cart.flatMap((item:CartItem) => {
+        const cartArray = cart.flatMap((item: CartItem) => {
             const product = productMap.get(
                 item.productId.toString()
             );
