@@ -1,10 +1,8 @@
 
 import React from 'react'
 import Gallary from '@/components/Home/Gallary'
-import TShirtProducts from '@/components/category/Products';
 import Products from '@/components/category/Products';
 import { Metadata } from 'next';
-
 
 type PageProps = {
   params: Promise<{ slug: string }>;
