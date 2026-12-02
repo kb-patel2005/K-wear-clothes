@@ -1,0 +1,44 @@
+*************************Section 1******************************
+-------------product basic detail------------
+    title:________________
+    short description:_________________
+    original price:_________________  discounted price:______________________
+    rating:_____
+
+-------------product Attribute(Specification)----------------
+    - images : [ ....., ....., .....]
+    - images connect with Attribute( color | material )
+    - color: red | yellow | blue
+    - size: X | L | M | XL | XXL
+    - material: steel | fiber | lather | cotton
+
+-------------more about product---------------
+    - Set the pace at the start of your running journey with the plush feel of the Nike Revolution 8. Since comfort is key to a successful run, we made sure every step is cushioned and flexible for a soft ride. It’s an evolution of a favorite with a breathable design.
+    - Outsole has an intuitive Nike design and flex grooves in the forefoot that create a comfortable and cushioned effect as you run
+    - Redesigned upper with targeted zones of ventilation and structure for lockdown, padded collar and tongue reduce hotspots.
+    - Lightweight midsole delivers responsive comfort from warm-ups to long walks
+
+-------------product highlights---------------
+    - material detail
+    - weight
+    - purpose
+
+************************section 2**********************************
+
+Related Product
+
+************************reviews************************************
+
+************************CTA****************************************
+
+************************Footer*************************************
+
+
+/////////////////////////////////////////////////////////////////////
+
+for small card need
+- title
+- rating
+- category
+- original price
+- discount price

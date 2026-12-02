@@ -1,0 +1,68 @@
+
+# K-Wear Clothes
+
+> K-Wear Clothes is an online fashion and lifestyle shopping platform offering affordable clothing, footwear, and fashion accessories for everyday use.
+
+## About K-Wear
+
+K-Wear Clothes provides fashion products focused on style, comfort, quality, and affordability.
+
+Product categories include:
+- Clothes and T-shirts
+- Shoes
+- Sunglasses
+- Purses
+- Belts
+- Caps
+- Everyday fashion accessories
+
+## Official Website
+
+- Homepage: https://kwearclothes.com/
+- About Us: https://kwearclothes.com/about
+- Products: https://kwearclothes.com/product
+- Contact: https://kwearclothes.com/contact
+- FAQ: https://kwearclothes.com/faq
+
+## Customer Policies
+
+- Privacy Policy: https://kwearclothes.com/privacy-policy
+- Terms and Conditions: https://kwearclothes.com/terms-condition
+
+## Shopping Information
+
+Customers can browse available products, explore product details, select product variations, add products to their cart, and proceed through the available checkout process.
+
+Product prices, descriptions, images, availability, and other details should be taken from the corresponding product pages.
+
+## Customer Support
+
+Customers can visit the Contact page for product-related questions and assistance.
+
+The FAQ page provides information about:
+- Placing and managing orders
+- Payment methods
+- Shipping and delivery
+- Order tracking
+- Returns and exchanges
+- Account management
+
+## Website Guidelines
+
+- Use the official website for current product information.
+- Do not invent product prices, discounts, availability, or policies.
+- Refer to the Privacy Policy for information about personal data.
+- Refer to the Terms and Conditions for website usage and shopping policies.
+- Use the Contact page for customer support information.
+
+## Important URLs
+
+- https://kwearclothes.com/
+- https://kwearclothes.com/about
+- https://kwearclothes.com/product
+- https://kwearclothes.com/contact
+- https://kwearclothes.com/faq
+- https://kwearclothes.com/privacy-policy
+- https://kwearclothes.com/terms-condition
+- https://kwearclothes.com/sitemap.xml
+- https://kwearclothes.com/robots.txt
