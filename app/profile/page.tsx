@@ -6,7 +6,6 @@ import { useRouter } from "next/navigation";
 import { useAppDispatch, useAppSelector } from "@/redux/hook";
 import { setCurrentUser, User } from "@/redux/features/currentUser/currentUserSlice";
 
-
 const emptyProfile: User = {
     _id: "",
     firstName: "",
@@ -135,7 +134,7 @@ export default function ProfilePage() {
                 method: "PATCH",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify(
-                    Object.fromEntries(fields.map(({ key }) => [key, profile[key]]))
+                    Object.fromEntries(fields.map(({ key }) => [key, profile?.[key]]))
                 ),
             });
 
@@ -159,6 +158,10 @@ export default function ProfilePage() {
     // if (loading) {
     //     return <p className="p-8 text-stone-500">Loading profile...</p>;
     // }
+
+    if (!profile) {
+        return <p className="p-8 text-stone-500">Unable to load profile.</p>;
+    }
 
     return (
         <main className="mx-auto max-w-7xl py-8">
@@ -234,10 +237,13 @@ export default function ProfilePage() {
                                             name={key}
                                             value={profile[key]}
                                             onChange={(e) =>
-                                                setProfile((prev: User) => ({
-                                                    ...prev,
-                                                    [key]: e.target.value,
-                                                }))
+                                                setProfile((prev) => {
+                                                    if (!prev) return prev;
+                                                    return {
+                                                        ...prev,
+                                                        [key]: e.target.value,
+                                                    };
+                                                })
                                             }
                                             className="w-full rounded-lg border border-stone-300 bg-white px-4 py-3 outline-none focus:border-[#D4AF37] focus:ring-2 focus:ring-[#D4AF37]/30"
                                         />)}
