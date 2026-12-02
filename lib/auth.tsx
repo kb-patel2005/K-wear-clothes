@@ -23,9 +23,7 @@ export async function getAuthenticatedUser() {
 
     try {
         const { payload } = await jwtVerify(token, secretKey);
-        if (typeof payload.userId !== "string") 
-            return null;
-
+        if (typeof payload.userId !== "string") return null;
         return payload.userId;
     } catch {
         return null;

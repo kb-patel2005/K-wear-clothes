@@ -1,9 +1,15 @@
-type FAQItem = {
+interface FAQ {
+  category: string;
   question: string;
   answer: string;
-};
+}
 
-export default function FAQSchema({ faqs }: { faqs: FAQItem[] }) {
+interface FAQSchemaProps {
+  faqs: FAQ[];
+}
+
+export default function FAQSchema({ faqs }: FAQSchemaProps) {
+
   const schema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -21,7 +27,7 @@ export default function FAQSchema({ faqs }: { faqs: FAQItem[] }) {
     <script
       type="application/ld+json"
       dangerouslySetInnerHTML={{
-        __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
+        __html: JSON.stringify(schema),
       }}
     />
   );

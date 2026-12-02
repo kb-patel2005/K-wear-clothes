@@ -1,4 +1,4 @@
-import { connection, NextResponse } from "next/server";
+import {  NextResponse } from "next/server";
 import mongoose from "mongoose";
 import User from "@/models/User";
 import Product from "@/models/Product";
@@ -15,7 +15,6 @@ interface CartItem {
 export async function GET() {
     try {
 
-        await connection();
         const userId = await getAuthenticatedUser();
 
         if (!userId || !mongoose.isValidObjectId(userId)) {
