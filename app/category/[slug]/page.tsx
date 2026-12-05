@@ -16,11 +16,6 @@ const images = [
     { id: 5, src: '/T-shirt6.png' },
 ];
 
-async function DynamicMarker() {
-    await connection();
-    return null;
-}
-
 async function CategoryProducts({ params }: PageProps) {
     const { slug } = await params;
 
@@ -32,9 +27,7 @@ async function CategoryProducts({ params }: PageProps) {
 export default function Page({ params }: PageProps) {
     return (
         <main className="mx-auto w-full">
-            <Suspense fallback={null}>
-                <DynamicMarker />
-            </Suspense>
+            
             <Gallary wid="100%" circles={images} />
 
             <Suspense fallback={<p>Loading products...</p>}>

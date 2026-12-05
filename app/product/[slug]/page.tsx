@@ -45,19 +45,12 @@ export async function generateMetadata({
     };
 }
 
-async function DynamicMarker() {
-    await connection();
-    return null;
-}
-
 export default async function Page({ params, searchParams }: PageProps) {
      const { slug } = await params;
     const { category } = await searchParams;
     return (
         <>
-            <Suspense fallback={null}>
-                <DynamicMarker />
-            </Suspense>
+        
             <Suspense fallback={<p>Loading product...</p>}>
                 <ProductDisplay id={slug} />;
             </Suspense>
