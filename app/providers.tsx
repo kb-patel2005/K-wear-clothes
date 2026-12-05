@@ -3,25 +3,21 @@
 import { Provider } from "react-redux";
 import { makeStore } from "../redux/store";
 import type { AppStore } from "../redux/store";
-import { useEffect,  useState } from "react";
+import { useRef } from "react";
 
 export default function Providers({
     children,
 }: {
     children: React.ReactNode;
 }) {
-    const [store, setStore] = useState<AppStore | null>(null);
+    const storeRef = useRef<AppStore | null>(null);
 
-    useEffect(() => {
-        setStore(makeStore());
-    }, []);
-
-    if (!store) {
-        return null;
+    if (!storeRef.current) {
+        storeRef.current = makeStore();
     }
 
     return (
-        <Provider store={store}>
+        <Provider store={storeRef.current}>
             {children}
         </Provider>
     );

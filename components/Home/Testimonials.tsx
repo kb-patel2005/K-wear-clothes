@@ -59,8 +59,6 @@ const testimonials = [
 ];
 
 const Testimonials = () => {
-    // Duplicate cards for seamless infinite scrolling
-    const infiniteReviews = [...testimonials, ...testimonials];
 
     return (
         <section className="w-full overflow-hidden py-12">
@@ -97,7 +95,7 @@ const Testimonials = () => {
                                 </div>
 
                                 <p className="line-clamp-3 text-sm leading-6 text-neutral-600">
-                                    "{item.review}"
+                                    &quot;{item.review}&quot;
                                 </p>
                             </div>
 

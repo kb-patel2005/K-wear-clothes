@@ -1,4 +1,4 @@
-import FAQ, { faqData } from '@/components/Faq/FAQ'
+import FAQ from '@/components/Faq/FAQ'
 import CTA from '@/components/Home/CTA'
 import Testimonials from '@/components/Home/Testimonials'
 import FAQSchema from '@/components/seo/FAQSchema'

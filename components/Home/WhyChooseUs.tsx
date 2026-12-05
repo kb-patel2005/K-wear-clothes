@@ -53,7 +53,7 @@ export default function WhyChooseUs() {
 
                     {/* Feature Cards */}
                     <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-                        {features.map((item, index) => (
+                        {features.map((item) => (
                             <div
                                 key={item.title}
                                 className="group flex gap-3 rounded-2xl border border-[#D4AF37]/20 bg-white p-5  shadow-[0_5px_10px_rgba(0,0,0,0.15),inset_0_2px_4px_rgba(255,255,255,0.9),inset_0_-2px_4px_rgba(184,154,50,0.3)]  transition-all duration-300 hover:-translate-y-2 hover:border-[#D4AF37] hover:shadow-xl hover:shadow-[#D4AF37]/10 "

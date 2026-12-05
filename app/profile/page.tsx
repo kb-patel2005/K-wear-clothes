@@ -6,20 +6,6 @@ import { useRouter } from "next/navigation";
 import { useAppDispatch, useAppSelector } from "@/redux/hook";
 import { setCurrentUser, User } from "@/redux/features/currentUser/currentUserSlice";
 
-const emptyProfile: User = {
-    _id: "",
-    firstName: "",
-    lastName: "",
-    addressLine: "",
-    city: "",
-    state: "",
-    country: "India",
-    postalCode: "",
-    email: "",
-    phone: "",
-    role: "user"
-};
-
 const fields: { key: keyof User; label: string }[] = [
     { key: "firstName", label: "First name" },
     { key: "lastName", label: "Last name" },

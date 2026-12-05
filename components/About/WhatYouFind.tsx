@@ -50,7 +50,7 @@ export default function WhatYouFind() {
                 <div className="mb-12 flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
                     <div className="max-w-2xl">
                         <span className="text-xs font-bold tracking-[3px] text-[#B89A32]">
-                            WHAT YOU'LL FIND
+                            WHAT YOU&apos;LL FIND
                         </span>
 
                         <h2 className="mt-4 font-['Lora'] text-3xl font-bold leading-tight text-[#242424] sm:text-4xl">

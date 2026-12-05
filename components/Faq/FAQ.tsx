@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useMemo, useState } from "react";
-import { Search, Plus, Minus, MessageCircle, Headphones } from "lucide-react";
+import { Search, Plus, Minus } from "lucide-react";
 
 export const faqData = [
     {
@@ -118,7 +118,7 @@ export default function FAQ() {
                         Got Questions?
                     </p>
                     <h2 className="text-3xl font-bold sm:text-4xl">
-                        We're Here to <span className="text-[#B89A32]">Help</span>
+                        We&apos;re Here to <span className="text-[#B89A32]">Help</span>
                     </h2>
                     <p className="mt-3 text-sm text-gray-500">
                         Explore our frequently asked questions below.

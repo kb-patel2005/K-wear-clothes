@@ -35,12 +35,12 @@ export default function OurStory() {
                     <p className="text-base leading-8 text-gray-500">
                         At Krish Home Accessories, we believe shopping for
                         the everyday should feel easy. Useful products,
-                        comfortable choices and a good deal shouldn't be
+                        comfortable choices and a good deal shouldn&apos;t be
                         hard to find.
                     </p>
 
                     <p className="text-base leading-8 text-gray-500">
-                        That's why our shop brings together the things you
+                        That&apos;s why our shop brings together the things you
                         wear, work with and enjoy — so you can spend less
                         time searching and more time getting on with your day.
                     </p>

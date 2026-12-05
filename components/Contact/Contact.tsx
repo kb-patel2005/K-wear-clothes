@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from "react";
-import { ArrowUpRight, ArrowRight, Mail, Phone, MapPin } from "lucide-react";
+import { ArrowUpRight, ArrowRight, Mail, Phone } from "lucide-react";
 
 const contactInfo = [
     {
@@ -34,8 +34,9 @@ export default function Contact() {
 
     const [submitted, setSubmitted] = useState(false);
 
-    const handleChange = (e: any) => {
-        const { name, value, type, checked } = e.target;
+    const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
+        const { name, value, type } = e.target;
+        const checked = (e.target as HTMLInputElement).checked;
 
         setFormData((prev) => ({
             ...prev,
@@ -43,7 +44,7 @@ export default function Contact() {
         }));
     };
 
-    const handleSubmit = (e: any) => {
+    const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
 
         // Connect your backend or email service here.
@@ -73,7 +74,7 @@ export default function Contact() {
                         <div className="flex flex-col gap-5 pb-2">
                             <p className="font-inter text-sm leading-7 text-gray-500 sm:text-base">
                                 Have a project in mind or a question for us?
-                                We're all ears. Let's make something meaningful,
+                                We&apos;re all ears. Let&apos;s make something meaningful,
                                 together.
                             </p>
 
@@ -101,14 +102,12 @@ export default function Contact() {
                         </h2>
 
                         <p className="font-['Roboto_Condensed'] text-base leading-6 text-neutral-500">
-                            We're an independent design studio shaping
+                            We&apos;re an independent design studio shaping
                             thoughtful brands and digital experiences.
                         </p>
                     </div>
 
                     {contactInfo.map((item) => {
-                        const Icon = item.icon;
-
                         return (
                             <div
                                 key={item.label}

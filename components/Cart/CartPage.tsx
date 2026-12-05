@@ -16,8 +16,8 @@ export default function CartPage() {
   const [cart, setCart] = useState<CartItem[] | null>();
 
   const updateQuantity = (id: CartItem["productId"], change: number) => {
-    setCart((previous: any) =>
-      previous.map((item: CartItem) =>
+    setCart(() =>
+      cart?.map((item: CartItem) =>
         item.productId === id
           ? { ...item, quantity: Math.max(1, item.quantity + change) }
           : item
@@ -50,8 +50,6 @@ export default function CartPage() {
     (total, item) => total + item.price * item.quantity,
     0
   ) ?? 0;
-
-  const money = (amount: number) => `₹${amount.toLocaleString("en-IN")}`;
 
   return (
     <div className="mx-auto w-full max-w-7xl py-8">
@@ -86,7 +84,7 @@ export default function CartPage() {
                 <div className="flex gap-2 my-1">
 
                   {Object.entries(item.variant)
-                    .map(([key, value]) => <div className="py-1 pr-2 rounded-lg"><span className="font-bold text-[#CE8946]">{key}:</span>{" "}<span className="font-bold">{value}</span></div>)}
+                    .map(([key, value]) => <div className="py-1 pr-2 rounded-lg" key={key}><span className="font-bold text-[#CE8946]">{key}:</span>{" "}<span className="font-bold">{value}</span></div>)}
 
                 </div>
 

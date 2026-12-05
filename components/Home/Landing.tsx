@@ -5,11 +5,11 @@ import { Typewriter } from 'react-simple-typewriter'
 import Gallery from './Gallary'
 
 const images = [
-    { id: 1, src: "/watch1.png" },
-    { id: 2, src: "/shoe1.png" },
-    { id: 4, src: "/purse1.png" },
-    { id: 5, src: "/hodiee1.png" },
-    { id: 6, src: "/cap1.png" },
+    { id: 1, src: "/watch1.webp" },
+    { id: 2, src: "/shoe1.webp" },
+    { id: 4, src: "/purse1.webp" },
+    { id: 5, src: "/hodiee1.webp" },
+    { id: 6, src: "/cap1.webp" },
 ];
 
 export default function Landing() {
@@ -51,7 +51,7 @@ export default function Landing() {
 
                     {/* Description */}
                     <p className="mb-8 text-base leading-7 text-[#77715F] sm:text-lg">
-                        Explore products you'll love at prices you'll appreciate.
+                        Explore products you&apos;ll love at prices you&apos;ll appreciate.
                         Enjoy exclusive deals, quality products, and a seamless
                         shopping experience — all in one place.
                     </p>
@@ -74,7 +74,7 @@ export default function Landing() {
                 </div>
 
                 <div className='w-full lg:w-[55%] lg:min-w-[350px]'>
-                    <Gallery wid='600px' circles={images} />
+                    <Gallery circles={images} />
                 </div>
             </div>
 

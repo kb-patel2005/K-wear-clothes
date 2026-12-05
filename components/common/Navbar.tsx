@@ -6,6 +6,7 @@ import React, { useEffect, useState } from 'react'
 import { useAppDispatch, useAppSelector } from "@/redux/hook";
 import { setCurrentUser, User } from '@/redux/features/currentUser/currentUserSlice';
 import { ChevronRight, LogOut, UserRound } from 'lucide-react';
+import { useRouter } from 'next/navigation';
 
 const navitems = ["Shirt", "T-shirt", "Jeans", "shoes", "Sun glasses", "wallet", "purse" ];
 
@@ -25,6 +26,8 @@ export default function Navbar() {
     );
 
     const dispatch = useAppDispatch();
+
+    const router = useRouter();
 
     useEffect(() => {
         async function checkUser() {
@@ -140,7 +143,7 @@ export default function Navbar() {
                                                     dispatch(setCurrentUser(null as unknown as User));
                                                     setOpen(false);
 
-                                                    window.location.href = "/signin";
+                                                    router.push("/signin?register=true");
                                                 }
                                             } catch (error) {
                                                 console.error("Logout failed:", error);

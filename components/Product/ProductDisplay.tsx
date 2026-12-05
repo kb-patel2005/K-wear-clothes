@@ -7,6 +7,7 @@ import MoreAboutProduct from "./MoreAboutProduct";
 import { useAppDispatch, useAppSelector } from "@/redux/hook";
 import { ProductAttributeValue, setCurrentProduct } from "@/redux/features/currentProduct/currentProductSlice";
 
+
 export default function ProductDetails({ id }: { id: string }) {
 
     const dispatch = useAppDispatch();
@@ -112,7 +113,7 @@ export default function ProductDetails({ id }: { id: string }) {
             imageIdx: activeImage
         };
 
-        const response = await fetch(`${baseUrl}/api/cart`, {
+        await fetch(`${baseUrl}/api/cart`, {
             method: "PUT",
             headers: {
                 "Content-Type": "application/json",
@@ -260,7 +261,7 @@ export default function ProductDetails({ id }: { id: string }) {
                                 {/* Attribute Values */}
                                 <div className="flex flex-wrap items-center gap-3">
 
-                                    {attribute.values.map((value: any) => {
+                                    {attribute.values.map((value: ProductAttributeValue) => {
 
                                         const isSelected = variant[attribute.title.toLowerCase()] === value.name;
 

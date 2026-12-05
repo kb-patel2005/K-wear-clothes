@@ -3,6 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import { Mail, Phone, MapPin, Globe } from "lucide-react";
+import Link from "next/link";
 
 const Footer = () => {
     return (
@@ -51,10 +52,10 @@ const Footer = () => {
                         </h3>
 
                         <ul className="flex flex-col gap-4 text-sm text-Grays-Black">
-                            <li><a href="/" className="transition hover:text-[#D4AF37]">Home</a></li>
-                            <li><a href="/about" className="transition hover:text-[#D4AF37]">About</a></li>
-                            <li><a href="/products" className="transition hover:text-[#D4AF37]">Products</a></li>
-                            <li><a href="/contact" className="transition hover:text-[#D4AF37]">Contact</a></li>
+                            <li><Link href="/" className="transition hover:text-[#D4AF37]">Home</Link></li>
+                            <li><Link href="/about" className="transition hover:text-[#D4AF37]">About</Link></li>
+                            <li><Link href="/products" className="transition hover:text-[#D4AF37]">Products</Link></li>
+                            <li><Link href="/contact" className="transition hover:text-[#D4AF37]">Contact</Link></li>
                         </ul>
                     </div>
 

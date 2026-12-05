@@ -1,6 +1,6 @@
 import SignIn from '@/components/SignIn/SignIn'
 import { Metadata } from 'next';
-import React from 'react'
+import React, { Suspense } from 'react'
 
 export const metadata: Metadata = {
   title: "create your free account with k-wear",
@@ -26,7 +26,9 @@ export const metadata: Metadata = {
 export default function page() {
   return (
     <>
-      <SignIn />
+      <Suspense fallback={<p>Loading SignIn...</p>}>
+        <SignIn />
+      </Suspense>
     </>
   )
 }

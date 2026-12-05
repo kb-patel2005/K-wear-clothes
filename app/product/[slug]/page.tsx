@@ -4,7 +4,6 @@ import ProductDisplay from '@/components/Product/ProductDisplay'
 import RelatedProducts from '@/components/Product/RelatedProduct'
 import { Suspense } from 'react'
 import type { Metadata } from "next";
-import { connection } from 'next/server'
 
 type PageProps = {
     params: Promise<{ slug: string }>;
@@ -46,7 +45,7 @@ export async function generateMetadata({
 }
 
 export default async function Page({ params, searchParams }: PageProps) {
-     const { slug } = await params;
+    const { slug } = await params;
     const { category } = await searchParams;
     return (
         <>

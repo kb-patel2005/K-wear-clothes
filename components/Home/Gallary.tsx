@@ -9,7 +9,7 @@ export interface Circles {
     src: string;
 }
 
-export default function ProductGallery({wid, circles}:{wid: string, circles: Circles[]}) {
+export default function ProductGallery({ circles}:{ circles: Circles[]}) {
     const [active, setActive] = useState(0);
     const total = circles.length;
 
@@ -75,7 +75,7 @@ export default function ProductGallery({wid, circles}:{wid: string, circles: Cir
 
                                 <motion.img
                                     src={item.src}
-                                    alt={`K-waer clothes collection`}
+                                    alt={`K-wear clothes collection`}
                                     className="relative z-10 h-full w-full object-contain p-2"
                                     animate={{
                                         y: position === 0 ? [0, -7, 0] : 0,

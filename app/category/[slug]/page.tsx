@@ -27,7 +27,7 @@ export default function Page({ params }: PageProps) {
     return (
         <main className="mx-auto w-full">
             
-            <Gallary wid="100%" circles={images} />
+            <Gallary circles={images} />
 
             <Suspense fallback={<p>Loading products...</p>}>
                 <CategoryProducts params={params} />

@@ -303,12 +303,12 @@ export default function AuthForm() {
                     {/* Forgot Password - Only Login */}
                     {!isRegister && (
                         <div className="-mt-3 flex justify-end">
-                            <a
+                            <Link
                                 href="/forgot-password"
                                 className="text-sm font-medium text-[#CE8946] hover:text-[#D4AF37]"
                             >
                                 Forgot Password?
-                            </a>
+                            </Link>
                         </div>
                     )}
 
@@ -341,7 +341,7 @@ export default function AuthForm() {
                     ) : (
                         <>
                             <span className="text-stone-400">
-                                Don't have an account?
+                                Don&apos;t have an account?
                             </span>{" "}
 
                             <Link
