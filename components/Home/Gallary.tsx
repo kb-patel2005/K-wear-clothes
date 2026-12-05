@@ -71,10 +71,8 @@ export default function ProductGallery({wid, circles}:{wid: string, circles: Cir
                         >
                             <div className="relative flex h-full w-full items-center justify-center">
 
-                                {/* Ground Shadow */}
                                 <div className="absolute bottom-4 left-1/2 h-6 w-[65%] -translate-x-1/2 rounded-full bg-black/25 blur-xl" />
 
-                                {/* Product */}
                                 <motion.img
                                     src={item.src}
                                     alt={`K-waer clothes collection`}

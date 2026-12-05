@@ -82,7 +82,6 @@ const Testimonials = () => {
             </div>
 
             {/* Infinite Slider */}
-            {/* Main Reviews Container */}
             <div className="w-full overflow-hidden">
                 <div className="flex w-max animate-testimonial-scroll gap-5">
                     {[...testimonials, ...testimonials].map((item, index) => (
@@ -92,11 +91,8 @@ const Testimonials = () => {
                         >
                             <div className="flex flex-col gap-4">
                                 <div className="flex items-center justify-between">
-                                    <span className="text-lg tracking-wide text-[#D4AF37]">
-                                        ★★★★★
-                                    </span>
-                                    <span className="text-xs text-[#242424]">
-                                        {item.date}
+                                    <span className="text-lg tracking-wide text-[#D4AF37]"> ★★★★★ </span>
+                                    <span className="text-xs text-[#242424]">{item.date}
                                     </span>
                                 </div>
 
