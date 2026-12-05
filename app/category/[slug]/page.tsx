@@ -7,12 +7,12 @@ type PageProps = {
 };
 
 const images = [
-    { id: 1, src: '/t-shirt.png' },
-    { id: 2, src: '/t-shirt2.png' },
-    { id: 3, src: '/t-shirt3.png' },
-    { id: 8, src: '/t-shirt4.png' },
-    { id: 4, src: '/t-shirt5.png' },
-    { id: 5, src: '/T-shirt6.png' },
+    { id: 1, src: '/t-shirt.1.png' },
+    { id: 2, src: '/t-shirt2.1.png' },
+    { id: 3, src: '/t-shirt3.1.png' },
+    { id: 8, src: '/t-shirt4.1.png' },
+    { id: 4, src: '/t-shirt5.1.png' },
+    { id: 5, src: '/T-shirt6.1.png' },
 ];
 
 async function CategoryProducts({ params }: PageProps) {
