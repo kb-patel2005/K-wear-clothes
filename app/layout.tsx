@@ -17,6 +17,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://your-domain.com"),
   title: {
     default: 'k-wear clothes',
     template: '%s | k-wear clothes',
@@ -76,7 +77,7 @@ const organizationSchema = {
   logo: "https://www.yourdomain.com/logo.png",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
       lang="en"

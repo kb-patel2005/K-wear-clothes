@@ -2,68 +2,70 @@ import CTA from '@/components/Home/CTA'
 import Testimonials from '@/components/Home/Testimonials'
 import ProductDisplay from '@/components/Product/ProductDisplay'
 import RelatedProducts from '@/components/Product/RelatedProduct'
-import JsonLd from '@/components/seo/JsonLD'
-import { Metadata } from 'next'
-import React from 'react'
+import { Suspense } from 'react'
+import type { Metadata } from "next";
+import { connection } from 'next/server'
 
 type PageProps = {
-  params: Promise<{ slug: string }>;
-  searchParams: Promise<{ category?: string }>;
+    params: Promise<{ slug: string }>;
+    searchParams: Promise<{ category?: string }>;
 };
 
 export async function generateMetadata({
-  params,
-  searchParams,
+    params,
 }: PageProps): Promise<Metadata> {
-  const { slug } = await params;
-  const { category } = await searchParams;
+    const { slug } = await params;
 
-  const title = slug.replace(/-/g, " ");
+    const productName = slug
+        .replace(/-/g, " ")
+        .replace(/\b\w/g, (char) => char.toUpperCase());
 
-  return {
-    title: `${title} | K-wear Clothes`,
-    description: `explore ${title} from our ${category} collection at K-Wear Clothes. Designed for style, comfort, and quality, perfect for everyday wear and special occasions.`,
-  };
+    const title = `${productName} | K-Wear Clothes`;
+
+    const description =
+        `Explore ${productName} at K-Wear Clothes. Discover stylish, comfortable, and quality clothing.`;
+
+    const baseUrl = "https://kwearclothes.com";
+
+    return {
+        title,
+        description,
+        alternates: {
+            canonical: `${baseUrl}/product/${slug}`,
+        },
+        openGraph: {
+            title,
+            description,
+            url: `${baseUrl}/product/${slug}`,
+            siteName: "K-Wear Clothes",
+            images: ["/og-image.jpg"],
+            locale: "en_IN",
+            type: "website",
+        },
+    };
 }
 
-export default async function page(
-  { params, searchParams }: { params: Promise<{ slug: string }>, searchParams: Promise<{ category: string }> }
-) {
+async function DynamicMarker() {
+    await connection();
+    return null;
+}
 
-  const { slug } = await params;
-  const { category } = await searchParams;
+export default async function Page({ params, searchParams }: PageProps) {
+     const { slug } = await params;
+    const { category } = await searchParams;
+    return (
+        <>
+            <Suspense fallback={null}>
+                <DynamicMarker />
+            </Suspense>
+            <Suspense fallback={<p>Loading product...</p>}>
+                <ProductDisplay id={slug} />;
+            </Suspense>
 
-  const response = await fetch(
-    `/api/products/${slug}`,
-    { cache: 'no-store' }
-  );
+            <RelatedProducts category={category || 'T-shirts'} />
 
-  const result = await response.json();
-  const product = result.product;
-
-  const productSchema = product ? {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: product.title,
-    description: product.shortDescription,
-    image: product.images,
-    offers: {
-      "@type": "Offer",
-      priceCurrency: "INR",
-      price: product.discountPrice,
-      url: `https://www.yourdomain.com/product/${slug}`,
-      availability: "https://schema.org/InStock",
-    },
-  } : null;
-
-
-  return (
-    <main>
-      {productSchema && <JsonLd data={productSchema} />}
-      <ProductDisplay id={slug} />
-      <RelatedProducts category={category} />
-      <Testimonials />
-      <CTA />
-    </main>
-  )
+            <Testimonials />
+            <CTA />
+        </>
+    );
 }

@@ -2,18 +2,18 @@ import { NextRequest, NextResponse } from "next/server";
 import Product from "@/models/Product";
 import connectDB from "@/lib/mongodb";
 
+
 export async function GET(request: NextRequest) {
+    const category = await request.nextUrl.searchParams.get("category");
+    if (!category) {
+        return NextResponse.json(
+            { success: false, message: "Category is required" },
+            { status: 400 }
+        );
+    }
     try {
+
         await connectDB();
-
-        const category = request.nextUrl.searchParams.get("category");
-
-        if (!category) {
-            return NextResponse.json(
-                { success: false, message: "Category is required" },
-                { status: 400 }
-            );
-        }
 
         const products = await Product.find({ category })
             .select("id title rating category originalPrice discountPrice images")

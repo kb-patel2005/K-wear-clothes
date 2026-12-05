@@ -5,12 +5,14 @@ import { Product, setCurrentProduct } from "@/redux/features/currentProduct/curr
 import { useAppDispatch } from "@/redux/hook";
 import { useEffect, useState } from "react";
 
-export default function Products() {
+export default function Products({category}: {category: string}) {
     const dispatch = useAppDispatch();
     const router = useRouter();
 
     const [products, setProducts] = useState<Product[]>([]);
     const [loading, setLoading] = useState(true);
+
+    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL;
 
     useEffect(() => {
         const controller = new AbortController();
@@ -20,7 +22,7 @@ export default function Products() {
                 setLoading(true);
 
                 const response = await fetch(
-                    `/api/products?category=T-shirt`,
+                    `${baseUrl}/api/products?category=${category}`,
                     { signal: controller.signal }
                 );
 
@@ -54,7 +56,7 @@ export default function Products() {
 
     const handleProductClick = (product: (typeof products)[number]) => {
         dispatch(setCurrentProduct(product));
-        router.push(`/product/${product.id}?category=${product.category}`);
+        router.push(`${baseUrl}/product/${product.id}?category=${product.category}`);
     };
 
     return (
@@ -68,7 +70,7 @@ export default function Products() {
                     </p>
 
                     <h2 className="mt-2 text-3xl font-bold text-[#09273A] sm:text-4xl">
-                        T-Shirt Collection
+                        {category} Collection
                     </h2>
 
                     <p className="mt-2 text-sm text-gray-500">

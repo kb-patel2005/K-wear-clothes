@@ -82,6 +82,8 @@ export default function RelatedProducts({ onProductClick, category }: RelatedPro
     const [products, setProducts] = useState<ProductCard[]>([]);
     const [loading, setLoading] = useState(true);
 
+    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL;
+
     useEffect(() => {
         const controller = new AbortController();
 
@@ -90,7 +92,7 @@ export default function RelatedProducts({ onProductClick, category }: RelatedPro
                 setLoading(true);
 
                 const response = await fetch(
-                    `/api/products?category=${category}`,
+                    `${baseUrl}/api/products?category=${category}`,
                     { signal: controller.signal }
                 );
 

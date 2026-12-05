@@ -17,6 +17,8 @@ export default function ProductDetails({ id }: { id: string }) {
     const [quantity, setQuantity] = useState(1);
     const [variant, setVariant] = useState<Record<string, string>>({});
 
+    const baseUrl = process.env.NEXT_PUBLIC_BASE_URL;
+
     useEffect(() => {
         const controller = new AbortController();
 
@@ -26,7 +28,7 @@ export default function ProductDetails({ id }: { id: string }) {
             dispatch(setCurrentProduct(null));
 
             try {
-                const response = await fetch(`/api/products/${id}`, {
+                const response = await fetch(`${baseUrl}/api/products/${id}`, {
                     signal: controller.signal,
                     cache: "no-store",
                 });
@@ -110,7 +112,7 @@ export default function ProductDetails({ id }: { id: string }) {
             imageIdx: activeImage
         };
 
-        const response = await fetch(`/api/cart`, {
+        const response = await fetch(`${baseUrl}/api/cart`, {
             method: "PUT",
             headers: {
                 "Content-Type": "application/json",

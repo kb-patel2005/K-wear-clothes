@@ -3,20 +3,11 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import React, { useEffect, useState } from 'react'
-
 import { useAppDispatch, useAppSelector } from "@/redux/hook";
 import { setCurrentUser, User } from '@/redux/features/currentUser/currentUserSlice';
 import { ChevronRight, LogOut, UserRound } from 'lucide-react';
 
-const navitems = [
-    "Shirt",
-    "T-shirt",
-    "Jeans",
-    "shoes",
-    "Sun glasses",
-    "wallet",
-    "purse"
-]
+const navitems = ["Shirt", "T-shirt", "Jeans", "shoes", "Sun glasses", "wallet", "purse" ];
 
 const navitems2 = [
     { "name": "Home", "href": "/" },
