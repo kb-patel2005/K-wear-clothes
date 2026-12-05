@@ -9,23 +9,23 @@ import Gallery from './Gallary'
 const images = [
     {
         id: 1,
-        src: "/watch.png"
+        src: "/watch1.png"
     },
     {
         id: 2,
-        src: "/shoe.png"
+        src: "/shoe1.png"
     },
     {
         id: 4,
-        src: "/purse.png"
+        src: "/purse1.png"
     },
     {
         id: 5,
-        src: "/hodiee.png"
+        src: "/hodiee1.png"
     },
     {
         id: 6,
-        src: "/cap.png"
+        src: "/cap1.png"
     },
 ];
 
