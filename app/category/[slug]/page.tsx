@@ -1,7 +1,6 @@
 import React, { Suspense } from 'react';
 import Gallary from '@/components/Home/Gallary';
 import Products from '@/components/category/Products';
-import { connection } from 'next/server';
 
 type PageProps = {
     params: Promise<{ slug: string }>;

@@ -22,7 +22,7 @@ export default function Products({category}: {category: string}) {
                 setLoading(true);
 
                 const response = await fetch(
-                    `${baseUrl}/api/products?category=${category}`,
+                    `${baseUrl}/api/products?category=T-shirt`,
                     { signal: controller.signal }
                 );
 

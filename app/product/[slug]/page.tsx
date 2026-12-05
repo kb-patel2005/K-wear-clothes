@@ -50,7 +50,7 @@ export default async function Page({ params, searchParams }: PageProps) {
     const { category } = await searchParams;
     return (
         <>
-        
+    
             <Suspense fallback={<p>Loading product...</p>}>
                 <ProductDisplay id={slug} />;
             </Suspense>
