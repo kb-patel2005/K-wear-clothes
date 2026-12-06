@@ -5,7 +5,7 @@ import React from 'react'
 
 const products = [
     {
-        _id:"6b152acfe88346181dddc1e9",
+        _id:"6b15a49a14af2061e710ea31",
         id: 12,
         title: "Casual High Top Sneakers",
         category: "Shoes",
@@ -16,7 +16,7 @@ const products = [
         tag: "Bestseller",
     },
     {
-        _id:"6b1535ece88346181dddc20a",
+        _id:"6b15a49a14af2061e710ea3b",
         id: 43,
         title: "Elegant Mini Shoulder Purse",
         category: "Purse",
@@ -27,7 +27,7 @@ const products = [
         tag: "Popular",
     },
     {
-        _id: "6b1530f3e88346181dddc1ef",
+        _id: "6b15a49a14af2061e710ea36",
         id: 18,
         title: "Classic Silver Analog Watch",
         category: "Watch",
@@ -38,7 +38,7 @@ const products = [
         tag: "New",
     },
     {
-        _id: "6b082a2b63f8a3eb809f80b2",
+        _id: "6b15a49a14af2061e710ea3d",
         id: 8,
         title: "Everyday Cotton Crew Neck T-Shirt",
         category: "T-shirt",
