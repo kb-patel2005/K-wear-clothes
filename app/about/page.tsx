@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: "everything about clothes collection ",
   description: "Explore clothes and more about K-Wear. We share our story through quality fashion, timeless styles, and designs made for every day. Make easy your daily life.",
   alternates: {
-    canonical: "https://kwearclothes.com/about",
+    canonical: "https://k-wear-clothes.vercel.app/about",
   },
   openGraph: {
     title: "About K-Wear Clothes | Our Story & Fashion Collection",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     description:
       "Explore the story behind K-Wear Clothes. Discover our approach to everyday fashion, quality clothing, comfortable styles, and affordable collections.",
 
-    url: "https://kwearclothes.com/about",
+    url: "https://k-wear-clothes.vercel.app/about",
     siteName: "K-Wear Clothes",
 
     images: [
@@ -61,17 +61,17 @@ const aboutSchema = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
   "name": "About K-Wear Clothes",
-  "url": "https://www.yourdomain.com/about",
+  "url": "https://k-wear-clothes.vercel.app/about",
   "description": "Learn more about K-Wear Clothes, our clothing collections, our vision, and our commitment to style, comfort, and quality.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "K-Wear Clothes",
-    "url": "https://www.yourdomain.com"
+    "url": "https://k-wear-clothes.vercel.app"
   },
   "about": {
     "@type": "Organization",
     "name": "K-Wear Clothes",
-    "url": "https://www.yourdomain.com"
+    "url": "https://k-wear-clothes.vercel.app"
   }
 };
 

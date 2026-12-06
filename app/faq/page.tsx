@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     "Find answers to frequently asked questions about K-Wear Clothes, including orders, payments, shipping, delivery, returns, exchanges, and account support.",
 
   alternates: {
-    canonical: "https://kwearclothes.com/faq",
+    canonical: "https://k-wear-clothes.vercel.app/faq",
   },
 
   openGraph: {
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     description:
       "Need help shopping with K-Wear? Find answers about placing orders, payment methods, shipping, delivery tracking, returns, exchanges, and customer support.",
 
-    url: "https://kwearclothes.com/faq",
+    url: "https://k-wear-clothes.vercel.app/faq",
     siteName: "K-Wear Clothes",
 
     images: [

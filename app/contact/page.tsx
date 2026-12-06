@@ -9,14 +9,14 @@ export const metadata: Metadata = {
   title: "k-wear community provide contact support ",
   description: "any type of product related query then contact to us and join with us and share your query with k-wear community they are provide desirable answer to you.",
   alternates: {
-    canonical: "https://kwearclothes.com/contact",
+    canonical: "https://k-wear-clothes.vercel.app/contact",
   },
   openGraph: {
     title: "Contact K-Wear Clothes | Customer Support",
     description:
       "Have questions about our clothing collections or orders? Contact K-Wear Clothes and get support from our team.",
 
-    url: "https://kwearclothes.com/contact",
+    url: "https://k-wear-clothes.vercel.app/contact",
     siteName: "K-Wear Clothes",
     images: [
       {
@@ -57,12 +57,12 @@ const contactSchema = {
   "@context": "https://schema.org",
   "@type": "ContactPage",
   "name": "Contact K-Wear Clothes",
-  "url": "https://www.yourdomain.com/contact",
+  "url": "https://k-wear-clothes.vercel.app/contact",
   "description": "Contact K-Wear Clothes for assistance with products, orders, payments, shipping, returns, and customer support.",
   "mainEntity": {
     "@type": "Organization",
     "name": "K-Wear Clothes",
-    "url": "https://www.yourdomain.com",
+    "url": "https://k-wear-clothes.vercel.app",
     "contactPoint": {
       "@type": "ContactPoint",
       "contactType": "customer support",

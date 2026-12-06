@@ -18,16 +18,16 @@ Product categories include:
 
 ## Official Website
 
-- Homepage: https://kwearclothes.com/
-- About Us: https://kwearclothes.com/about
-- Products: https://kwearclothes.com/product
-- Contact: https://kwearclothes.com/contact
-- FAQ: https://kwearclothes.com/faq
+- Homepage: https://k-wear-clothes.vercel.app//
+- About Us: https://k-wear-clothes.vercel.app//about
+- Products: https://k-wear-clothes.vercel.app//product
+- Contact: https://k-wear-clothes.vercel.app//contact
+- FAQ: https://k-wear-clothes.vercel.app//faq
 
 ## Customer Policies
 
-- Privacy Policy: https://kwearclothes.com/privacy-policy
-- Terms and Conditions: https://kwearclothes.com/terms-condition
+- Privacy Policy: https://k-wear-clothes.vercel.app//privacy-policy
+- Terms and Conditions: https://k-wear-clothes.vercel.app//terms-condition
 
 ## Shopping Information
 
@@ -57,12 +57,12 @@ The FAQ page provides information about:
 
 ## Important URLs
 
-- https://kwearclothes.com/
-- https://kwearclothes.com/about
-- https://kwearclothes.com/product
-- https://kwearclothes.com/contact
-- https://kwearclothes.com/faq
-- https://kwearclothes.com/privacy-policy
-- https://kwearclothes.com/terms-condition
-- https://kwearclothes.com/sitemap.xml
-- https://kwearclothes.com/robots.txt
+- https://k-wear-clothes.vercel.app//
+- https://k-wear-clothes.vercel.app//about
+- https://k-wear-clothes.vercel.app//product
+- https://k-wear-clothes.vercel.app//contact
+- https://k-wear-clothes.vercel.app//faq
+- https://k-wear-clothes.vercel.app//privacy-policy
+- https://k-wear-clothes.vercel.app//terms-condition
+- https://k-wear-clothes.vercel.app//sitemap.xml
+- https://k-wear-clothes.vercel.app//robots.txt

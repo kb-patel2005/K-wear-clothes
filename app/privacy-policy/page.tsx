@@ -11,7 +11,7 @@ export const metadata: Metadata = {
         "Read the K-Wear Clothes Privacy Policy to understand how we collect, use, store, and protect your personal information when you browse or shop on our website.",
 
     alternates: {
-        canonical: "https://kwearclothes.com/privacy-policy",
+        canonical: "https://k-wear-clothes.vercel.app/privacy-policy",
     },
 
     openGraph: {
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
         description:
             "Learn how K-Wear Clothes handles your personal information, protects your privacy, and manages data collected through our website and shopping services.",
 
-        url: "https://kwearclothes.com/privacy-policy",
+        url: "https://k-wear-clothes.vercel.app/privacy-policy",
         siteName: "K-Wear Clothes",
 
         images: [
@@ -143,12 +143,12 @@ const privacySchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Privacy Policy",
-    "url": "https://www.yourdomain.com/privacy-policy",
+    "url": "https://k-wear-clothes.vercel.app/privacy-policy",
     "description": "Read the K-Wear Clothes Privacy Policy to understand how we collect, use, protect, and manage your personal information.",
     "isPartOf": {
         "@type": "WebSite",
         "name": "K-Wear Clothes",
-        "url": "https://www.yourdomain.com"
+        "url": "https://k-wear-clothes.vercel.app/"
     }
 };
 

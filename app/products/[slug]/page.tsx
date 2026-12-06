@@ -24,7 +24,7 @@ export async function generateMetadata({
     const description =
         `Explore ${productName} at K-Wear Clothes. Discover stylish, comfortable, and quality clothing.`;
 
-    const baseUrl = "https://kwearclothes.com";
+    const baseUrl = "https://k-wear-clothes.vercel.app/";
 
     return {
         title,

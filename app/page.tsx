@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: "best & affortable clothes collection ",
   description: "k-wear is selling best & budget friendly clothes, shoes, sunglasses, purse, belt, cap which are use in your daily life.we are provide best deal for you ",
   alternates: {
-    canonical: "https://kwearclothes.com/",
+    canonical: "https://k-wear-clothes.vercel.app/",
   },
 
   openGraph: {
@@ -19,12 +19,12 @@ export const metadata: Metadata = {
     description:
       "k-wear is selling best & budget friendly clothes, shoes, sunglasses, purse, belt, cap which are use in your daily life.we are provide best deal for you ",
 
-    url: "https://kwearclothes.com/",
+    url: "https://k-wear-clothes.vercel.app/",
     siteName: "K-Wear Clothes",
 
     images: [
       {
-        url: "/og-image.jpg",
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: "K-Wear affordable fashion and clothing collection",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     title: "Affordable Fashion & Clothing | K-Wear Clothes",
     description:
       "k-wear is selling best & budget friendly clothes, shoes, sunglasses, purse, belt, cap which are use in your daily life.we are provide best deal for you ",
-    images: ["/og-image.jpg"],
+    images: ["/og-image.png"],
   },
 
   robots: {

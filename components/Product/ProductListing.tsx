@@ -179,7 +179,7 @@ export default function ProductListing() {
   }, [selectedCategory, sortBy]);
 
   useEffect(() => {
-    setProducts([]);
+    // setProducts([]);
 
     fetchProducts(1, false);
   }, [fetchProducts]);

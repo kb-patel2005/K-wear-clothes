@@ -52,7 +52,7 @@ export default function CartPage() {
   ) ?? 0;
 
   return (
-    <div className="mx-auto w-full max-w-7xl py-8">
+    <div className="mx-auto w-full max-w-7xl py-8 xl:px-0 px-5">
       <h1 className=" text-3xl font-bold text-[#D4AF37]">
         Your Choose product
       </h1>

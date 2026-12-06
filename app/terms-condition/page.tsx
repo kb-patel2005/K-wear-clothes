@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     "Read the K-Wear Clothes Terms and Conditions to understand our website usage rules, shopping policies, orders, payments, shipping, returns, and customer responsibilities.",
 
   alternates: {
-    canonical: "https://kwearclothes.com/terms-condition",
+    canonical: "https://k-wear-clothes.vercel.app/terms-condition",
   },
 
   openGraph: {
@@ -20,12 +20,12 @@ export const metadata: Metadata = {
     description:
       "Review the terms and conditions for using K-Wear Clothes, including online shopping rules, order processing, payment policies, shipping, returns, and customer responsibilities.",
 
-    url: "https://kwearclothes.com/terms-condition",
+    url: "https://k-wear-clothes.vercel.app/terms-condition",
     siteName: "K-Wear Clothes",
 
     images: [
       {
-        url: "/og-image.jpg",
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: "K-Wear Clothes Terms and Conditions",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     title: "Terms & Conditions | K-Wear Clothes",
     description:
       "Understand K-Wear Clothes website rules, shopping policies, orders, payments, shipping, and returns.",
-    images: ["/og-image.jpg"],
+    images: ["/og-image.png"],
   },
 
   robots: {
@@ -146,12 +146,12 @@ const termsSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Terms and Conditions",
-    "url": "https://www.yourdomain.com/terms-condition",
+    "url": "https://k-wear-clothes.vercel.app/terms-condition",
     "description": "Read the K-Wear Clothes Terms and Conditions covering website usage, orders, payments, shipping, returns, and customer responsibilities.",
     "isPartOf": {
         "@type": "WebSite",
         "name": "K-Wear Clothes",
-        "url": "https://www.yourdomain.com"
+        "url": "https://k-wear-clothes.vercel.app"
     }
 };
 
