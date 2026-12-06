@@ -36,21 +36,34 @@ export default function Landing() {
                     </div>
 
                     {/* Main Heading */}
-                    <h1 className="mb-5 text-4xl font-extrabold  text-[#242424] sm:text-5xl lg:text-[64px]">
+
+                    <h1 className="mb-5 text-4xl font-extrabold leading-tight text-[#242424] sm:text-5xl lg:text-[64px]">
                         We are selling{" "}
-                        <span className="text-[#D4AF37]">
+                        <span className="inline-block min-w-[5.5em] whitespace-nowrap text-[#D4AF37]">
                             <Typewriter
-                                words={['Shirt', 'T-Shirt', 'Jacket', 'Shoes', 'Hoodies', 'Watches', 'Bags', 'Sunglasses', 'Accessories']}
+                                words={[
+                                    "Shirt",
+                                    "T-Shirt",
+                                    "Jacket",
+                                    "Shoes",
+                                    "Hoodies",
+                                    "Watches",
+                                    "Bags",
+                                    "Sunglasses",
+                                    "Accessories",
+                                ]}
                                 loop={0}
                                 cursor
-                                cursorStyle='_'
+                                cursorStyle="_"
                                 typeSpeed={70}
                                 deleteSpeed={50}
                                 delaySpeed={1000}
                             />
                         </span>
-                        Shop Smarter.
+                        <br/>
+                        {" "}Shop Smarter.
                     </h1>
+
 
                     {/* Description */}
                     <p className="mb-8 text-base leading-7 text-[#77715F] sm:text-lg">
