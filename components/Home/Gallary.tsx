@@ -2,7 +2,7 @@
 
 import React from 'react'
 import { useEffect, useState } from "react";
-import { motion } from "framer-motion";
+import { LazyMotion, domAnimation, m  } from "framer-motion";
 
 export interface Circles {
     id: number;
@@ -32,6 +32,7 @@ export default function ProductGallery({ circles}:{ circles: Circles[]}) {
     }, []);
 
     return (
+        <LazyMotion features={domAnimation}>
         <div className={`relative flex h-[550px] w-full items-center justify-center overflow-clip rounded-2xl`}>
 
             <div className="relative flex h-full w-full items-center justify-center">
@@ -41,7 +42,7 @@ export default function ProductGallery({ circles}:{ circles: Circles[]}) {
                     const visible = Math.abs(position) <= 2;
 
                     return (
-                        <motion.button
+                        <m.button
                             key={item.id}
                             type="button"
                             onClick={() => setActive(index)}
@@ -73,7 +74,7 @@ export default function ProductGallery({ circles}:{ circles: Circles[]}) {
 
                                 <div className="absolute bottom-4 left-1/2 h-6 w-[65%] -translate-x-1/2 rounded-full bg-black/25 blur-xl" />
 
-                                <motion.img
+                                <m.img
                                     src={item.src}
                                     alt={`K-wear clothes collection`}
                                     className="relative z-10 h-full w-full object-contain p-2"
@@ -90,10 +91,11 @@ export default function ProductGallery({ circles}:{ circles: Circles[]}) {
                                     }}
                                 />
                             </div>
-                        </motion.button>
+                        </m.button>
                     );
                 })}
             </div>
         </div>
+        </LazyMotion>
     );
 }

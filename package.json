@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "analyze": "set ANALYZE=true&& next build"
   },
   "dependencies": {
     "@reduxjs/toolkit": "^2.15.0",
@@ -22,6 +23,7 @@
     "react-simple-typewriter": "^5.0.1"
   },
   "devDependencies": {
+    "@next/bundle-analyzer": "^16.5.0",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",

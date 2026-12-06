@@ -1,8 +1,11 @@
 'use client'
 
+import dynamic from 'next/dynamic';
 import React from 'react'
 import { Typewriter } from 'react-simple-typewriter'
-import Gallery from './Gallary'
+const ProductGallery = dynamic(
+    () => import("./Gallary"),
+);
 
 const images = [
     { id: 1, src: "/watch1.webp" },
@@ -74,7 +77,7 @@ export default function Landing() {
                 </div>
 
                 <div className='w-full lg:w-[55%] lg:min-w-[350px]'>
-                    <Gallery circles={images} />
+                    <ProductGallery circles={images} />
                 </div>
             </div>
 

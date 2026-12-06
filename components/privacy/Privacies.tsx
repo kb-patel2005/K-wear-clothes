@@ -8,7 +8,6 @@ export interface Sector{
     para: string[];
 }
 
-
 export default function Privacies({data}:{data:Sector[]}) {
     const [active, setActive] = useState(data[0].id);
 
