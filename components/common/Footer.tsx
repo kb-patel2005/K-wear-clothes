@@ -11,7 +11,8 @@ const Footer = () => {
 
             <div className="mx-auto max-w-7xl py-12">
 
-                <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.4fr] lg:gap-8">
+                {/* <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.4fr] lg:gap-8"> */}
+                <div className="flex justify-between flex-wrap gap-6 lg:gap-20">
 
                     {/* Brand */}
                     <div className="flex flex-col gap-0">
@@ -37,7 +38,7 @@ const Footer = () => {
                                     key={index}
                                     href="#"
                                     aria-label={`Social link ${index + 1}`}
-                                    className="flex h-8 w-8 items-center justify-center rounded-full bg-new-primary text-white transition hover:-translate-y-1 hover:opacity-80"
+                                    className="flex h-8 w-8 items-center justify-center rounded-full bg-new-primary text-black transition hover:-translate-y-1 hover:opacity-80"
                                 >
                                     <Icon size={16} />
                                 </a>
@@ -46,31 +47,33 @@ const Footer = () => {
                     </div>
 
                     {/* Quick Links */}
-                    <div>
-                        <h3 className="mb-5 text-2xl font-bold text-[#D4AF37]">
-                            Quick links
-                        </h3>
+                    <div className="flex gap-10 sm:flex-row sm:gap-20 lg:gap-40">
+                        <div>
+                            <h3 className="mb-5 text-2xl font-bold text-[#D4AF37]">
+                                Quick links
+                            </h3>
 
-                        <ul className="flex flex-col gap-4 text-sm text-Grays-Black">
-                            <li><Link href="/" className="transition hover:text-[#D4AF37]">Home</Link></li>
-                            <li><Link href="/about" className="transition hover:text-[#D4AF37]">About</Link></li>
-                            <li><Link href="/products" className="transition hover:text-[#D4AF37]">Products</Link></li>
-                            <li><Link href="/contact" className="transition hover:text-[#D4AF37]">Contact</Link></li>
-                        </ul>
-                    </div>
+                            <ul className="flex flex-col gap-4 text-sm text-Grays-Black">
+                                <li><Link href="/" className="transition hover:text-[#D4AF37]">Home</Link></li>
+                                <li><Link href="/about" className="transition hover:text-[#D4AF37]">About</Link></li>
+                                <li><Link href="/products" className="transition hover:text-[#D4AF37]">Products</Link></li>
+                                <li><Link href="/contact" className="transition hover:text-[#D4AF37]">Contact</Link></li>
+                            </ul>
+                        </div>
 
-                    {/* Who We Are */}
-                    <div>
-                        <h3 className="mb-5 text-2xl font-bold text-[#D4AF37]">
-                            Who are we
-                        </h3>
+                        {/* Who We Are */}
+                        <div>
+                            <h3 className="mb-5 text-2xl font-bold text-[#D4AF37]">
+                                Who are we
+                            </h3>
 
-                        <ul className="flex flex-col gap-4 text-sm text-Grays-Black">
-                            <li><a href="/career" className="transition hover:text-[#D4AF37]">Career</a></li>
-                            <li><a href="/privacy-policy" className="transition hover:text-[#D4AF37]">Privacy Policy</a></li>
-                            <li><a href="/faq" className="transition hover:text-[#D4AF37]">FAQs</a></li>
-                            <li><a href="/terms-condition" className="transition hover:text-[#D4AF37]">Terms & conditions </a></li>
-                        </ul>
+                            <ul className="flex flex-col gap-4 text-sm text-Grays-Black">
+                                <li><a href="/career" className="transition hover:text-[#D4AF37]">Career</a></li>
+                                <li><a href="/privacy-policy" className="transition hover:text-[#D4AF37]">Privacy Policy</a></li>
+                                <li><a href="/faq" className="transition hover:text-[#D4AF37]">FAQs</a></li>
+                                <li><a href="/terms-condition" className="transition hover:text-[#D4AF37]">Terms & conditions </a></li>
+                            </ul>
+                        </div>
                     </div>
 
                     {/* Contact */}

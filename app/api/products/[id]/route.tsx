@@ -10,16 +10,9 @@ export async function GET(
     await connectDB();
 
     const { id } = await params;
-    const productId = Number(id);
 
-    if (!Number.isSafeInteger(productId) || productId < 1) {
-      return NextResponse.json(
-        { success: false, message: "Invalid product ID" },
-        { status: 400 }
-      );
-    }
-
-    const product = await Product.findOne({ id: productId });
+    // const product = await Product.findOne({ id: productId });
+    const product = await Product.findById(id);
 
     if (!product) {
       return NextResponse.json(

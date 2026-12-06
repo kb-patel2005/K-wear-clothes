@@ -22,7 +22,7 @@ export default function Products({category}: {category: string}) {
                 setLoading(true);
 
                 const response = await fetch(
-                    `${baseUrl}/api/products?category=T-shirt`,
+                    `${baseUrl}/api/products/category?category=${category}`,
                     { signal: controller.signal }
                 );
 
@@ -56,7 +56,7 @@ export default function Products({category}: {category: string}) {
 
     const handleProductClick = (product: (typeof products)[number]) => {
         dispatch(setCurrentProduct(product));
-        router.push(`${baseUrl}/product/${product.id}?category=${product.category}`);
+        router.push(`${baseUrl}/products/${product._id}?category=${product.category}`);
     };
 
     return (
@@ -91,7 +91,7 @@ export default function Products({category}: {category: string}) {
 
                         return (
                             <div
-                                key={product.id}
+                                key={product._id}
                                 onClick={() => handleProductClick(product)}
                                 className="group relative w-full max-w-[352px] cursor-pointer overflow-hidden rounded-xl bg-white shadow-[9px_9px_4px_rgba(0,0,0,0.15)] transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
                             >

@@ -1,6 +1,7 @@
 import React from "react";
 
 const CTA = () => {
+    
     return (
         <section className="bg-[#FAF8F0] px-5 py-12 sm:px-10 lg:px-20 ">
             <div className="relative overflow-hidden rounded-3xl max-w-7xl lg:mx-auto border-1 border-[#D4AF37] py-12 text-center  shadow-[0_5px_10px_rgba(0,0,0,0.15),inset_0_2px_4px_rgba(255,255,255,0.9),inset_0_-2px_4px_rgba(184,154,50,0.3)]  sm:px-12">

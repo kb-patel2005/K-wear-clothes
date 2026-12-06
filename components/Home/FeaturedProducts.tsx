@@ -1,50 +1,59 @@
+'use client'
 
+import { useRouter } from 'next/navigation';
 import React from 'react'
 
 const products = [
     {
-        id: 1,
-        name: "Classic White Sneakers",
-        category: "Footwear",
-        price: 1499,
-        oldPrice: 1999,
-        rating: 4.8,
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNsb5maYpqnkwELPOXfaMugywhRNcCDn7PMO3FXtNA8Q&s=10",
+        _id:"6b152acfe88346181dddc1e9",
+        id: 12,
+        title: "Casual High Top Sneakers",
+        category: "Shoes",
+        originalPrice: 2899,
+        discountPrice: 1999,
+        rating: 4.6,
+        image: "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=1000",
         tag: "Bestseller",
     },
     {
-        id: 2,
-        name: "Premium Wrist Watch",
-        category: "Accessories",
-        price: 2199,
-        oldPrice: 2999,
-        rating: 4.7,
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqlqvGUxxs2uqtorubnubJl-WS8vhyvCU0AhHuTao8NA&s=10",
+        _id:"6b1535ece88346181dddc20a",
+        id: 43,
+        title: "Elegant Mini Shoulder Purse",
+        category: "Purse",
+        originalPrice: 1799,
+        discountPrice: 1099,
+        rating: 4.6,
+        image: "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d",
         tag: "Popular",
     },
     {
-        id: 3,
-        name: "Casual Cotton T-Shirt",
-        category: "Clothing",
-        price: 799,
-        oldPrice: 1099,
-        rating: 4.6,
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQta7RoRL7UjeSi5ivC43DJzqztq5oSi3z5Sxt6DREZmg&s=10",
+        _id: "6b1530f3e88346181dddc1ef",
+        id: 18,
+        title: "Classic Silver Analog Watch",
+        category: "Watch",
+        originalPrice: 3499,
+        discountPrice: 2499,
+        rating: 4.8,
+        image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1000",
         tag: "New",
     },
     {
-        id: 4,
-        name: "Modern Travel Backpack",
-        category: "Bags",
-        price: 1299,
-        oldPrice: 1799,
-        rating: 4.9,
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJb4bsfucEZKwJcBLdL088s8Eo1MRgDHnY3Sg6zxfLMw&s=10",
+        _id: "6b082a2b63f8a3eb809f80b2",
+        id: 8,
+        title: "Everyday Cotton Crew Neck T-Shirt",
+        category: "T-shirt",
+        originalPrice: 599,
+        discountPrice: 399,
+        rating: 4.4,
+        image: "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=1000",
         tag: "Trending",
     },
 ];
 
 export default function FeaturedProducts() {
+
+    const router = useRouter();
+
     return (
         <section className="bg-[#FAF8F0] px-5 py-12">
             <div className="mx-auto max-w-7xl">
@@ -67,19 +76,21 @@ export default function FeaturedProducts() {
                     </button>
                 </div>
 
-                <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                {/* <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 items-center justify-center"> */}
+                <div className="flex flex-wrap items-center justify-center gap-2 sm:justify-between">
                     {products.map((product) => (
 
                         <div
                             key={product.id}
-                            className="group relative w-full max-w-[352px] overflow-hidden rounded-xl bg-white shadow-[9px_9px_4px_rgba(0,0,0,0.15)] transition-all duration-300  hover:shadow-xl"
+                            onClick={() => router.push(`/products/${product._id}?category=${product.category}`)}
+                            className="group relative w-[20%] min-w-[310px] overflow-hidden rounded-xl bg-white shadow-[9px_9px_4px_rgba(0,0,0,0.15)] transition-all duration-300  hover:shadow-xl"
                         >
                             {/* Product Image */}
                             <div className="relative h-[320px] overflow-hidden bg-[#F5F2E9]">
                                 <img
                                     src={product.image}
-                                    alt={product.name}
-                                    className="h-full w-full object-fill transition-transform duration-500 group-hover:scale-110"
+                                    alt={product.title}
+                                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
                                 />
 
                                 {/* Product Tag */}
@@ -105,9 +116,9 @@ export default function FeaturedProducts() {
                                     </p>
 
                                     <h3 className="mt-1 font-['Roboto_Condensed'] text-2xl font-bold text-[#D4AF37]">
-                                        {product.name.length > 18
-                                            ? `${product.name.slice(0, 18)}...`
-                                            : product.name}
+                                        {product.title.length > 18
+                                            ? `${product.title.slice(0, 18)}...`
+                                            : product.title}
                                     </h3>
 
                                     <div className="mt-1 flex items-center gap-2 text-xs">
@@ -123,11 +134,11 @@ export default function FeaturedProducts() {
                                 <div className="mt-3 flex items-center justify-between gap-2">
                                     <div className="flex items-center gap-2">
                                         <span className="whitespace-nowrap text-xl font-bold text-[#242424]">
-                                            ₹{product.price.toLocaleString("en-IN")}
+                                            ₹{product.originalPrice.toLocaleString("en-IN")}
                                         </span>
 
                                         <span className="whitespace-nowrap text-xs text-[#8E8E93] line-through">
-                                            ₹{product.oldPrice.toLocaleString("en-IN")}
+                                            ₹{product.discountPrice.toLocaleString("en-IN")}
                                         </span>
                                     </div>
 

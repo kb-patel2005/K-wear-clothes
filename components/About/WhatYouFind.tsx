@@ -1,43 +1,44 @@
 
 import React from "react";
 import { ArrowUpRight } from "lucide-react";
+import Link from "next/link";
 
 const categories = [
     {
         title: "Comfort Shoes",
         description: "Step into your day",
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNsb5maYpqnkwELPOXfaMugywhRNcCDn7PMO3FXtNA8Q&s=10",
-        link: "/products",
+        link: "/category/Shoes",
     },
     {
-        title: "caps & hats",
-        description: "Your music, on the go",
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0nY1exPElAkb99VxskvvXYZXq-SimM-3iOyE_6I9htA&s=10",
-        link: "/products",
+        title: "Watches",
+        description: "Timeless style, every second.",
+        image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1000",
+        link: "/category/Watch",
     },
     {
         title: "Purse & Bags",
         description: "Tune into the little things",
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsQZtQZSIMHhNAOsLEgjXJGIwXNI92jfXm7O6n-L1aIQ&s=10",
-        link: "/products",
+        link: "/category/Purse",
     },
     {
         title: "jeans & pants",
         description: "For work and downtime",
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBeHXx4RCyncoyCfJM5GVS6hPXRV9TImMQubH53Fw73Q&s=10",
-        link: "/products",
+        link: "/category/Pants",
     },
     {
         title: "Sunglasses",
         description: "A little everyday style",
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUcM4kkQENjYI--1HzOccMee7g-RXrpGYjTQb98K0Uwg&s=10",
-        link: "/products",
+        link: "/category/Sunglasses",
     },
     {
         title: "T-Shirts",
         description: "Keep comfort close",
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEbmIwTAjZpjR5fCko_BQp9kMEgwddDKJk5jfngZ-8hg&s",
-        link: "/products",
+        link: "/category/T-Shirts",
     },
 ];
 
@@ -67,7 +68,7 @@ export default function WhatYouFind() {
                 {/* Categories */}
                 <div className="grid grid-cols-2 gap-5 sm:grid-cols-3 lg:grid-cols-6">
                     {categories.map((item) => (
-                        <a
+                        <Link
                             href={item.link}
                             key={item.title}
                             className="group min-w-0"
@@ -94,7 +95,7 @@ export default function WhatYouFind() {
                                     {item.description}
                                 </p>
                             </div>
-                        </a>
+                        </Link>
                     ))}
                 </div>
 

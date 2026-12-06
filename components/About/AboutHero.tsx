@@ -1,6 +1,7 @@
 
 import React from "react";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
+import Link from "next/link";
 
 export default function AboutHero() {
     return (
@@ -29,7 +30,7 @@ export default function AboutHero() {
                     </p>
 
                     <div className="flex flex-wrap items-center gap-6 pt-3">
-                        <a
+                        <Link
                             href="/products"
                             className="group inline-flex items-center gap-4 rounded-full bg-[#242424] px-7 py-3.5 text-sm font-bold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#D4AF37] hover:text-[#242424] hover:shadow-lg hover:shadow-[#D4AF37]/20"
                         >
@@ -38,14 +39,14 @@ export default function AboutHero() {
                                 size={19}
                                 className="transition-transform group-hover:translate-x-1"
                             />
-                        </a>
+                        </Link>
 
-                        <a
+                        <Link
                             href="#our-story"
                             className="font-semibold text-[#242424] transition-colors hover:text-[#B89A32]"
                         >
                             Our Story ↓
-                        </a>
+                        </Link>
                     </div>
                 </div>
 

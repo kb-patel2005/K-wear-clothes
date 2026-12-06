@@ -92,7 +92,7 @@ export default function RelatedProducts({ onProductClick, category }: RelatedPro
                 setLoading(true);
 
                 const response = await fetch(
-                    `${baseUrl}/api/products?category=${category}`,
+                    `${baseUrl}/api/products/category?category=${encodeURIComponent(category)}`,
                     { signal: controller.signal }
                 );
 
@@ -148,10 +148,10 @@ export default function RelatedProducts({ onProductClick, category }: RelatedPro
                 <div className="grid grid-cols-2 justify-items-center gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
                     {products.map((product:ProductCard) => (
                         <div
-                            key={product.id}
+                            key={product._id}
                             role={onProductClick ? "button" : undefined}
                             tabIndex={onProductClick ? 0 : undefined}
-                            onClick={() => router.push(`/product/${product.id}?category=${product.category}`)}
+                            onClick={() => router.push(`/products/${product._id}?category=${product.category}`)}
                             // onKeyDown={(event) => {
                             //     if (onProductClick && (event.key === "Enter" || event.key === " ")) {
                             //         onProductClick(product);

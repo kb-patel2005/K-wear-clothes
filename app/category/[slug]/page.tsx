@@ -19,7 +19,7 @@ async function CategoryProducts({ params }: PageProps) {
     const { slug } = await params;
 
     return (
-        <Products category={slug.replace(/-/g, ' ')} />
+        <Products category={slug} />
     );
 }
 
@@ -27,7 +27,7 @@ export default function Page({ params }: PageProps) {
     return (
         <main className="mx-auto w-full">
             
-            <Gallary circles={images} />
+            {/* <Gallary circles={images} /> */}
 
             <Suspense fallback={<p>Loading products...</p>}>
                 <CategoryProducts params={params} />
