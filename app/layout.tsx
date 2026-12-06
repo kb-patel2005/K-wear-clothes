@@ -22,6 +22,9 @@ export const metadata: Metadata = {
     default: 'k-wear clothes',
     template: '%s | k-wear clothes',
   },
+  verification: {
+    google: "x1c6FkpptxA_nrBE0MMShtg5O3gx652TfBkLECOpSmU",
+  },
   description: "k-wear is selling best & budget friendly clothes, shoes, sunglasses, purse, belt, cap which are use in your daily life.we are provide best deal for you ",
   alternates: {
     canonical: "https://k-wear-clothes.vercel.app/",
