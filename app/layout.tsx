@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: '%s | k-wear clothes',
   },
   verification: {
-    google: "x1c6FkpptxA_nrBE0MMShtg5O3gx652TfBkLECOpSmU",
+    google: "cU7vqLnHD8DNU_MMg_h4hWo65bREIttTKoAKMl7rYx0",
   },
   description: "k-wear is selling best & budget friendly clothes, shoes, sunglasses, purse, belt, cap which are use in your daily life.we are provide best deal for you ",
   alternates: {
