@@ -57,12 +57,12 @@ The FAQ page provides information about:
 
 ## Important URLs
 
-- https://k-wear-clothes.vercel.app//
-- https://k-wear-clothes.vercel.app//about
-- https://k-wear-clothes.vercel.app//product
-- https://k-wear-clothes.vercel.app//contact
-- https://k-wear-clothes.vercel.app//faq
-- https://k-wear-clothes.vercel.app//privacy-policy
-- https://k-wear-clothes.vercel.app//terms-condition
-- https://k-wear-clothes.vercel.app//sitemap.xml
-- https://k-wear-clothes.vercel.app//robots.txt
+- https://k-wear-clothes.vercel.app/
+- https://k-wear-clothes.vercel.app/about
+- https://k-wear-clothes.vercel.app/products
+- https://k-wear-clothes.vercel.app/contact
+- https://k-wear-clothes.vercel.app/faq
+- https://k-wear-clothes.vercel.app/privacy-policy
+- https://k-wear-clothes.vercel.app/terms-condition
+- https://k-wear-clothes.vercel.app/sitemap.xml
+- https://k-wear-clothes.vercel.app/robots.txt

@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://www.yourdomain.com";
+  const baseUrl = "https://k-wear-clothes.vercel.app/";
 
   const routes = [
     "",
