@@ -7,7 +7,7 @@ import { Metadata } from "next";
 
 
 export const metadata: Metadata = {
-  title: "best & affortable clothes collection ",
+  title: "best & affortable clothes collection | k-wear clothes",
   description: "k-wear is selling best & budget friendly clothes, shoes, sunglasses, purse, belt, cap which are use in your daily life.we are provide best deal for you ",
   alternates: {
     canonical: "https://k-wear-clothes.vercel.app/",

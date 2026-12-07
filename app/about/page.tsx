@@ -8,7 +8,7 @@ import { Metadata } from 'next'
 import React from 'react'
 
 export const metadata: Metadata = {
-  title: "everything about clothes collection ",
+  title: "everything about clothes collection",
   description: "Explore clothes and more about K-Wear. We share our story through quality fashion, timeless styles, and designs made for every day. Make easy your daily life.",
   alternates: {
     canonical: "https://k-wear-clothes.vercel.app/about",
