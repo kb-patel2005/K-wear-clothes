@@ -18,16 +18,16 @@ Product categories include:
 
 ## Official Website
 
-- Homepage: https://k-wear-clothes.vercel.app//
-- About Us: https://k-wear-clothes.vercel.app//about
-- Products: https://k-wear-clothes.vercel.app//product
-- Contact: https://k-wear-clothes.vercel.app//contact
-- FAQ: https://k-wear-clothes.vercel.app//faq
+- Homepage: https://k-wear-clothes.vercel.app/
+- About Us: https://k-wear-clothes.vercel.app/about
+- Products: https://k-wear-clothes.vercel.app/product
+- Contact: https://k-wear-clothes.vercel.app/contact
+- FAQ: https://k-wear-clothes.vercel.app/faq
 
 ## Customer Policies
 
-- Privacy Policy: https://k-wear-clothes.vercel.app//privacy-policy
-- Terms and Conditions: https://k-wear-clothes.vercel.app//terms-condition
+- Privacy Policy: https://k-wear-clothes.vercel.app/privacy-policy
+- Terms and Conditions: https://k-wear-clothes.vercel.app/terms-condition
 
 ## Shopping Information
 
