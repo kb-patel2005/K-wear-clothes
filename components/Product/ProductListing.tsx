@@ -25,79 +25,6 @@ type Pagination = {
   hasNextPage: boolean;
 };
 
-// const products: Product[] = [
-//   {
-//     id: 1,
-//     title: "Premium Cotton T-Shirt",
-//     category: "Clothing",
-//     price: 499,
-//     originalPrice: 800,
-//     image: "https://placehold.co/500x500?text=T-Shirt",
-//   },
-//   {
-//     id: 2,
-//     title: "Casual Sneakers",
-//     category: "Footwear",
-//     price: 349,
-//     originalPrice: 899,
-//     image: "https://placehold.co/500x500?text=Shoes",
-//   },
-//   {
-//     id: 3,
-//     title: "Classic Analog Watch",
-//     category: "Accessories",
-//     price: 6499,
-//     originalPrice: 7999,
-//     image: "https://placehold.co/500x500?text=Watch",
-//   },
-//   {
-//     id: 4,
-//     title: "Elegant Women's Purse",
-//     category: "Accessories",
-//     price: 999,
-//     originalPrice: 1199,
-//     image: "https://placehold.co/500x500?text=Purse",
-//   },
-//   {
-//     id: 5,
-//     title: "Slim Fit Jeans",
-//     category: "Clothing",
-//     price: 799,
-//     originalPrice: 1299,
-//     image: "https://placehold.co/500x500?text=Jeans",
-//   },
-//   {
-//     id: 6,
-//     title: "Classic Sunglasses",
-//     category: "Accessories",
-//     price: 799,
-//     originalPrice: 1299,
-//     image: "https://placehold.co/500x500?text=Sunglasses",
-//   },
-//   {
-//     id: 7,
-//     title: "Casual Formal Shirt",
-//     category: "Clothing",
-//     price: 799,
-//     originalPrice: 1299,
-//     image: "https://placehold.co/500x500?text=Shirt",
-//   },
-//   {
-//     id: 8,
-//     title: "Classic Baseball Cap",
-//     category: "Accessories",
-//     price: 149,
-//     originalPrice: 599,
-//     image: "https://placehold.co/500x500?text=Cap",
-//   },
-// ];
-
-const categories = [
-  { name: "Clothing", count: 3 },
-  { name: "Footwear", count: 1 },
-  { name: "Accessories", count: 4 },
-];
-
 export default function ProductListing() {
   const [products, setProducts] = useState<Product[]>([]);
 
@@ -321,7 +248,7 @@ export default function ProductListing() {
               {products.map((product) => (
                 <div
                   key={product._id}
-                  onClick={() => { router.push(`/products/${product._id}`); }}
+                  onClick={() => { router.push(`/products/${product._id}?category=${product.category}`); }}
                   className="group overflow-hidden rounded-lg border border-stone-200 bg-white transition-shadow hover:shadow-md"
                 >
                   {/* Product Image */}
