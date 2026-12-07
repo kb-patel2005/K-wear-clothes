@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: "/og-image.jpg",
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: "K-Wear affordable fashion and clothing collection",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     title: "Affordable Fashion & Clothing | K-Wear Clothes",
     description:
       "k-wear is selling best & budget friendly clothes, shoes, sunglasses, purse, belt, cap which are use in your daily life.we are provide best deal for you ",
-    images: ["/og-image.jpg"],
+    images: ["/og-image.png"],
   },
 
   robots: {

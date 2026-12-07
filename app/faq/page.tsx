@@ -27,7 +27,7 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: "/og-image.jpg",
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: "K-Wear Clothes Frequently Asked Questions",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     title: "FAQs | K-Wear Clothes",
     description:
       "Get answers about K-Wear orders, payments, shipping, returns, and customer support.",
-    images: ["/og-image.jpg"],
+    images: ["/og-image.png"],
   },
 
   robots: {

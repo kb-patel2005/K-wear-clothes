@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 
         images: [
             {
-                url: "/og-image.jpg",
+                url: "/og-image.png",
                 width: 1200,
                 height: 630,
                 alt: "K-Wear Clothes Privacy Policy",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
         title: "Privacy Policy | K-Wear Clothes",
         description:
             "Understand how K-Wear Clothes collects, uses, and protects your personal information.",
-        images: ["/og-image.jpg"],
+        images: ["/og-image.png"],
     },
 
     robots: {

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     siteName: "K-Wear Clothes",
     images: [
       {
-        url: "/og-image.jpg",
+        url: "/og-image.png",
         width: 1200,
         height: 630,
         alt: "Contact K-Wear Clothes Customer Support",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     title: "Contact K-Wear Clothes",
     description:
       "Connect with K-Wear Clothes for product queries and customer support.",
-    images: ["/og-image.jpg"],
+    images: ["/og-image.png"],
   },
 
   robots: {

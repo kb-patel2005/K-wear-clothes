@@ -37,7 +37,7 @@ export async function generateMetadata({
             description,
             url: `${baseUrl}/product/${slug}`,
             siteName: "K-Wear Clothes",
-            images: ["/og-image.jpg"],
+            images: ["/og-image.png"],
             locale: "en_IN",
             type: "website",
         },
