@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "best & affortable clothes collection ",
   description: "k-wear is selling best & budget friendly clothes, shoes, sunglasses, purse, belt, cap which are use in your daily life.we are provide best deal for you ",
   alternates: {
-    canonical: "https://k-wear-clothes.vercel.app/",
+    canonical: "https://k-wear-clothes.vercel.app/products",
   },
 
   openGraph: {
