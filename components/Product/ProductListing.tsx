@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { ChevronDown } from "lucide-react";
 
 import { useEffect, useCallback } from "react";
@@ -25,101 +25,197 @@ type Pagination = {
   hasNextPage: boolean;
 };
 
-export default function ProductListing() {
-  const [products, setProducts] = useState<Product[]>([]);
+export type InitialProductsResponse = {
+  success: boolean;
+  data: Product[];
+  pagination: Pagination;
+  categoryCounts: { _id: string; count: number }[];
+};
 
+
+export default function ProductListing({ initialData }: { initialData?: InitialProductsResponse; }) {
+  // const [products, setProducts] = useState<Product[]>([]);
+  // const router = useRouter();
+  // const [categoryCounts, setCategoryCounts] = useState(
+  //   new Map<string, number>()
+  // );
+  // const [selectedCategory, setSelectedCategory] = useState("All categories");
+  // const [sortBy, setSortBy] = useState("Featured");
+  // const [pagination, setPagination] = useState<Pagination>({
+  //   currentPage: 0,
+  //   totalPages: 0,
+  //   totalProducts: 0,
+  //   hasNextPage: false
+  // });
+  // const [loading, setLoading] = useState(false);
+  // const fetchProducts = useCallback(async ( page: number, append = false ) => {
+  //   try {
+  //     setLoading(true);
+
+  //     const params = new URLSearchParams({
+  //       page: String(page),
+  //       limit: "8",
+  //       category: selectedCategory,
+  //       sort: sortBy
+  //     });
+
+  //     const response = await fetch(
+  //       `https://k-wear-clothes.vercel.app/api/products?${params.toString()}`
+  //     );
+
+  //     const result = await response.json();
+
+  //     if (!result.success) {
+  //       throw new Error(result.message);
+  //     }
+
+  //     // Append products or replace products
+  //     setProducts(prev =>
+  //       append
+  //         ? [...prev, ...result.data]
+  //         : result.data
+  //     );
+
+  //     // Maintain category counts using Map
+  //     const counts = new Map<string, number>();
+
+  //     counts.set(
+  //       "All categories",
+  //       result.categoryCounts.reduce(
+  //         (total: number, item: { count: number }) =>
+  //           total + item.count,
+  //         0
+  //       )
+  //     );
+
+  //     result.categoryCounts.forEach(
+  //       (item: { _id: string; count: number }) => {
+  //         counts.set(item._id, item.count);
+  //       }
+  //     );
+
+  //     setCategoryCounts(counts);
+
+  //     setPagination(result.pagination);
+
+  //   } catch (error) {
+  //     console.error("Product fetching failed:", error);
+  //   } finally {
+  //     setLoading(false);
+  //   }
+  // }, [selectedCategory, sortBy]);
+
+  // useEffect(() => {
+  //   fetchProducts(1, false);
+  // }, [fetchProducts]);
+
+  // const handleLoadMore = () => {
+  //   if (loading || !pagination.hasNextPage) return;
+  //   fetchProducts(pagination.currentPage + 1, true);
+  // };
+
+  // if(loading) {
+  //   return <h1> products are loading </h1>
+  // }
+
+  const [products, setProducts] = useState<Product[]>(initialData?.data || []);
   const router = useRouter();
 
-  const [categoryCounts, setCategoryCounts] = useState(
-    new Map<string, number>()
-  );
-
-  const [selectedCategory, setSelectedCategory] =
-    useState("All categories");
-
-  const [sortBy, setSortBy] = useState("Featured");
-
-  const [pagination, setPagination] = useState<Pagination>({
-    currentPage: 0,
-    totalPages: 0,
-    totalProducts: 0,
-    hasNextPage: false
-  });
-
-  const [loading, setLoading] = useState(false);
-
-  const fetchProducts = useCallback(async ( page: number, append = false ) => {
-    try {
-      setLoading(true);
-
-      const params = new URLSearchParams({
-        page: String(page),
-        limit: "8",
-        category: selectedCategory,
-        sort: sortBy
-      });
-
-      const response = await fetch(
-        `https://k-wear-clothes.vercel.app/api/products?${params.toString()}`
-      );
-
-      const result = await response.json();
-
-      if (!result.success) {
-        throw new Error(result.message);
-      }
-
-      // Append products or replace products
-      setProducts(prev =>
-        append
-          ? [...prev, ...result.data]
-          : result.data
-      );
-
-      // Maintain category counts using Map
-      const counts = new Map<string, number>();
-
+  const [categoryCounts, setCategoryCounts] = useState<Map<string, number>>(() => {
+    const counts = new Map<string, number>();
+    if (initialData?.categoryCounts) {
       counts.set(
         "All categories",
-        result.categoryCounts.reduce(
-          (total: number, item: { count: number }) =>
-            total + item.count,
-          0
-        )
+        initialData.categoryCounts.reduce((total, item) => total + item.count, 0)
       );
-
-      result.categoryCounts.forEach(
-        (item: { _id: string; count: number }) => {
-          counts.set(item._id, item.count);
-        }
-      );
-
-      setCategoryCounts(counts);
-
-      setPagination(result.pagination);
-
-    } catch (error) {
-      console.error("Product fetching failed:", error);
-    } finally {
-      setLoading(false);
+      initialData.categoryCounts.forEach((item) => {
+        counts.set(item._id, item.count);
+      });
     }
-  }, [selectedCategory, sortBy]);
+    return counts;
+  });
+
+  const [selectedCategory, setSelectedCategory] = useState("All categories");
+  const [sortBy, setSortBy] = useState("Featured");
+
+  const [pagination, setPagination] = useState<Pagination>(
+    initialData?.pagination || {
+      currentPage: 0,
+      totalPages: 0,
+      totalProducts: 0,
+      hasNextPage: false,
+    }
+  );
+
+  // Only show loading on initial mount if server data wasn't passed
+  const [loading, setLoading] = useState(!initialData);
+  const isInitialMount = useRef(Boolean(initialData));
+
+  const fetchProducts = useCallback(
+    async (page: number, append = false) => {
+      try {
+        setLoading(true);
+
+        const params = new URLSearchParams({
+          page: String(page),
+          limit: "8",
+          category: selectedCategory,
+          sort: sortBy,
+        });
+
+        // Relative URL prevents domain/CORS mismatches
+        const response = await fetch(`/api/products?${params.toString()}`);
+        const result = await response.json();
+
+        if (!result.success) {
+          throw new Error(result.message);
+        }
+
+        setProducts((prev) => (append ? [...prev, ...result.data] : result.data));
+
+        const counts = new Map<string, number>();
+        counts.set(
+          "All categories",
+          result.categoryCounts.reduce(
+            (total: number, item: { count: number }) => total + item.count,
+            0
+          )
+        );
+
+        result.categoryCounts.forEach((item: { _id: string; count: number }) => {
+          counts.set(item._id, item.count);
+        });
+
+        setCategoryCounts(counts);
+        setPagination(result.pagination);
+      } catch (error) {
+        console.error("Product fetching failed:", error);
+      } finally {
+        setLoading(false);
+      }
+    },
+    [selectedCategory, sortBy]
+  );
 
   useEffect(() => {
-    // setProducts([]);
+    // Skip initial fetch because server data is already rendered
+    if (isInitialMount.current) {
+      isInitialMount.current = false;
+      return;
+    }
 
     fetchProducts(1, false);
   }, [fetchProducts]);
 
   const handleLoadMore = () => {
     if (loading || !pagination.hasNextPage) return;
-
     fetchProducts(pagination.currentPage + 1, true);
   };
 
-  if(loading) {
-    return <h1> products are loading </h1>
+  if (loading && products.length === 0) {
+    return <h1>Products are loading...</h1>;
   }
+
 
   return (
     <section className="flex flex-col lg:flex-row items-start gap-6 mx-auto max-w-7xl lg:gap-9 py-8">
