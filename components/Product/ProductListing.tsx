@@ -117,6 +117,10 @@ export default function ProductListing() {
     fetchProducts(pagination.currentPage + 1, true);
   };
 
+  if(loading) {
+    return <h1> products are loading </h1>
+  }
+
   return (
     <section className="flex flex-col lg:flex-row items-start gap-6 mx-auto max-w-7xl lg:gap-9 py-8">
 
@@ -312,7 +316,7 @@ export default function ProductListing() {
         ) : (
           <div className="rounded-lg border border-stone-200 py-16 text-center">
             <p className="text-lg font-bold text-stone-800">
-              No products found
+              products are loading...
             </p>
             <p className="mt-1 text-sm text-stone-500">
               Try selecting another category.
