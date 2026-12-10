@@ -60,7 +60,7 @@ export default function ProductListing() {
       });
 
       const response = await fetch(
-        `/api/products?${params.toString()}`
+        `https://k-wear-clothes.vercel.app/api/products?${params.toString()}`
       );
 
       const result = await response.json();
