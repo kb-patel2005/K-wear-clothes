@@ -4,8 +4,15 @@ export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
       userAgent: "*",
-      allow: "/",
-      disallow: "/api/",
+      allow: [
+        "/",
+        "/api/products",
+      ],
+      disallow: [
+        "/api/auth/",
+        "/api/cart/",
+        "/api/profile/",
+      ],
     },
     sitemap: "https://k-wear-clothes.vercel.app/sitemap.xml",
   };
