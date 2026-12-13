@@ -7,6 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: [
         "/",
         "/api/products",
+        "/api/auth/profile",
       ],
       disallow: [
         "/api/auth/",
