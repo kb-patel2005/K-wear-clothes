@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     description:
       "k-wear is selling best & budget friendly clothes, shoes, sunglasses, purse, belt, cap which are use in your daily life.we are provide best deal for you ",
 
-    url: "https://k-wear-clothes.vercel.app/",
+    url: "https://k-wear-clothes.vercel.app/products",
     siteName: "K-Wear Clothes",
 
     images: [
