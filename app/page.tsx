@@ -3,6 +3,7 @@ import FeaturedProducts from "@/components/Home/FeaturedProducts";
 import Landing from "@/components/Home/Landing";
 import Testimonials from "@/components/Home/Testimonials";
 import WhyChooseUs from "@/components/Home/WhyChooseUs";
+import JsonLd from "@/components/seo/JsonLD";
 import { Metadata } from "next";
 
 
@@ -67,10 +68,29 @@ export const metadata: Metadata = {
 
 };
 
+const homePageSchema = {
+  "@context": "https://schema.org",
+  "@type": "HomePage",
+  "name": "K-Wear Clothes best and affortable collection",
+  "url": "https://k-wear-clothes.vercel.app/",
+  "description": "k-wear is selling best & budget friendly clothes, shoes, sunglasses, purse, belt, cap which are use in your daily life.we are provide best deal for you ",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "K-Wear Clothes",
+    "url": "https://k-wear-clothes.vercel.app"
+  },
+  "about": {
+    "@type": "Organization",
+    "name": "K-Wear Clothes",
+    "url": "https://k-wear-clothes.vercel.app"
+  }
+};
+
 export default function Home() {
 
   return (
     <>
+      <JsonLd data={homePageSchema} />
       <Landing />
       <FeaturedProducts />
       <WhyChooseUs />
