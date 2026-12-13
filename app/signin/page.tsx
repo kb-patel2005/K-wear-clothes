@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "create your free account with k-wear | k-wear clothes",
     description: "create free account with K-Wear clothes and start your shopping. K-Wear Clothes account to manage orders, view  purchase history, enjoy seamless shopping.",
-    url: "https://k-wear-clothes.vercel.app/",
+    url: "https://k-wear-clothes.vercel.app/signin",
     siteName: "K-Wear Clothes",
     images: [
       {
