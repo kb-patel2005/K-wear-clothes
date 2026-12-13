@@ -49,17 +49,20 @@ export const metadata: Metadata = {
   },
 
   keywords: [
-    "clothing",
-    "fashion",
-    "men's wear",
-    "women's wear",
-    "trendy outfits",
-    "premium apparel",
-    "online clothing store",
+    "T-shirt for men",
+    "shirts for men",
+    "Shoes for men",
+    "mens hoodies",
+    "shoes for women",
     "K-Wear Clothes",
-    "casual wear",
+    "jeans for men",
+    "jeans",
+    "online shopping for clothes",
+    "sunglasses",
+    "watches",
+    "trending outfits",
     "stylish fashion",
-    "Afforable price"
+    "Afforable price",
   ],
 
 };
