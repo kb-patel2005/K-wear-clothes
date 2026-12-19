@@ -644,7 +644,7 @@ export default function FeaturedProducts() {
                 />
               </div>
 
-              <div className="p-4">
+              <div className="px-4 pb-4 pt-2">
                 <p className="text-xs font-medium uppercase text-gray-400">
                   {product.category}
                 </p>
@@ -663,9 +663,9 @@ export default function FeaturedProducts() {
                   </span>
                 </div>
 
-                <p className="mt-2 text-sm text-yellow-600">
+                {/* <p className="mt-2 text-sm text-yellow-600">
                   ★ {product.rating} / 5
-                </p>
+                </p> */}
 
                 <p className="mt-4 text-sm font-semibold text-gray-800">
                   View Details →
