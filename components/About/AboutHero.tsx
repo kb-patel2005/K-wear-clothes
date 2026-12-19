@@ -13,10 +13,10 @@ export default function AboutHero() {
                     <div className="flex items-center gap-3">
                         <div className="h-0.5 w-8 bg-[#D4AF37]" />
                         <span className="text-xs font-bold tracking-[3px] text-[#B89A32]">
-                            ABOUT KRISH HOME ACCESSORIES
+                            ABOUT K-WEAR PRODUCTS
                         </span>
                     </div>
-
+                    
                     <h1 className="font-['Lora'] text-4xl font-bold leading-tight text-[#242424] sm:text-5xl lg:text-6xl">
                         Little things.
                         <br />

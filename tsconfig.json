@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "components/Home/FeaturedProducts.tsx"  ],
   "exclude": ["node_modules"],
 }
