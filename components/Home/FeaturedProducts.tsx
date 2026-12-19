@@ -630,7 +630,7 @@ export default function FeaturedProducts() {
               onClick={() => openProduct(product)}
               className="group overflow-hidden rounded-xl border border-gray-200 bg-white text-left transition hover:-translate-y-1 hover:shadow-xl"
             >
-              <div className="relative flex h-64 items-center justify-center bg-gray-50 pt-2">
+              <div className="relative flex h-64 items-center justify-center bg-gray-50">
                 {product.tag && (
                   <span className="absolute left-3 top-3 z-10 rounded-full bg-yellow-400 px-3 py-1 text-xs font-semibold text-gray-900">
                     {product.tag}
@@ -640,7 +640,7 @@ export default function FeaturedProducts() {
                 <img
                   src={product.images[0]}
                   alt={product.title}
-                  className="h-full w-full object-contain transition duration-300 group-hover:scale-105 rounded-t-xl"
+                  className="h-full w-full object-contain object-top transition duration-300 group-hover:scale-105 rounded-t-xl"
                 />
               </div>
 
