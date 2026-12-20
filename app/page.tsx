@@ -351,7 +351,7 @@ const homePageSchema = {
       "name": product.title,
       "image": product.images,
       "description": product.shortDescription,
-      "keywords": product.keywords,
+      "keywords": [...product.keywords, "k-wear"],
 
       "brand": {
         "@type": "Brand",
