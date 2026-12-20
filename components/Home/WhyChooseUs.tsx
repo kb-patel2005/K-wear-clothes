@@ -25,7 +25,7 @@ const features = [
 
 export default function WhyChooseUs() {
     return (
-        <section className="relative bg-[#FAF8F0] px-5 pb-12 pt-6">
+        <section className="relative bg-[#FAF8F0] px-5 pb-12 pt-12">
             <div className="relative max-w-7xl mx-auto">
                 {/* Decorative circles */}
                 {/* <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-[#D4AF37]/10 blur-3xl" />

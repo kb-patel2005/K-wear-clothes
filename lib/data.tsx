@@ -99,10 +99,60 @@ export const products: Product[] = [
     },
   },
   {
+    id: 10,
+    title: "Ben Martin Boys Puffer Jacket | Black Quilted Padded Stylish Winter Jacket for Kids | Stand Collar, Zipper Pockets, Lightweight Warm Casual & Daily Wear Jacket",
+    description: "The Ben Martin Boys Puffer Jacket is made of Nylon with a Polyester lining. The nylon outer material is windproof and pill-resistant, making it durable for active kids while the polyester lining provides comfort and warmth.",
+    category: "jacket",
+    tag: "stylish jacket",
+    originalPrice: 3999,
+    discountPrice: 899,
+    images: [
+      "https://m.media-amazon.com/images/I/91tXoQt10nL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/71jbAESo-PL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/71bMH2l5e5L._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/81KJTylXZaL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/81s9kTtkzDL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock"
+    ],
+
+    amazonLink: "https://link.amazon/B08S3Clsd",
+    rating: 4.0,
+
+    topHighlights: [
+      "Material composition - Nylon",
+      "Style - A-Line Coat",
+      "Fit type - Regular",
+      "Length - Standard Length",
+      "Care instructions - Machine Wash",
+      "Country of Origin - India"
+    ],
+
+    aboutItem: [
+      "BOYS PUFFER QUILTED JACKET FOR WINTER: Horizontal quilted padding keeps your child warm in high winter and cold weather without feeling bulky. A lightweight padded jacket for boys that allows free movement all day, from school to play time.",
+      "STAND COLLAR JACKET WITHOUT HOOD: The high neck stand collar protects the neck from cold wind. A neat, stylish black jacket without hoodie, so it looks sharp for school, daily wear and family functions.",
+      "SMOOTH FRONT ZIPPER & 2 SIDE ZIPPER POCKETS: The full-length zipper is smooth and easy for kids to open and close. Two zipper side pockets keep small items safe and keep cold hands warm.",
+      "ELASTIC CUFFS & INNER POCKET: Stretchable cuffs seal out cold air and keep sleeves in place. The inner pocket holds a phone, school ID or small essentials safely.",
+      "DAILY WEAR, SCHOOL & PARTY STYLE FOR 6-14 YEARS: The classic black colour matches jeans, t-shirts, hoodies and sweaters. A regular fit winter jacket for boys and teen boys, suitable for school, travel, casual outings, parties and winter days. Please check the size chart before ordering."
+    ],
+
+    additionalInformation: {
+      "Material": "Nylon",
+      "Style": "A-Line Coat",
+      "Fit type": "Regular",
+      Length: "Standard Length",
+      "Care instructions": "Machine Wash",
+      Manufacturer: "Maruti Enterprises",
+      Packer: "Maruti Enterprises, A-41-487-31, GROUND FLOOR, SHOKEEN COMPLEX, OPPOSITE RAVI DASS MANDIR, PEERA GARHI, Delhi, 110087",
+      "Item weight": "250 g",
+      "Item Dimensions LxWxH": "22 x 18 x 3 Centimeters",
+      "Net Quantity": "1.00 Count",
+      "Generic Name": "Puffer Quilted Jacket",
+    },
+  },
+  {
     id: 6,
     title: "MADHAVISTA Men's Cotton Blend Checked Casual Shirt | Full Sleeve Button Down Shirt with Chest Pocket | Regular Fit Plaid for Casual, Smart Casual & Everyday Wear",
     description:
-      "",
+      "The MADHAVISTA Men's Cotton Blend Checked Casual Shirt is a versatile everyday shirt crafted from soft cotton blend fabric with a timeless checked pattern. It features a button-down collar, chest pocket, and regular fit that works effortlessly with jeans or trousers for casual or smart-casual occasions.",
     category: "Shirt",
     tag: "Shirt",
     originalPrice: 1499,
@@ -144,6 +194,97 @@ export const products: Product[] = [
       "Generic Name": "Shirt",
     },
   },
+  {
+    id: 11,
+    title: "Ben Martin Men’s Black Quilted Winter Jackets || Lightweight Puffer Jacket for Men || Full Sleeve Stand Collar Jacket:s || Warm & Comfortable Winter Wear || Casual & Travel Jacket' for Men'",
+    description: "The Ben Martin Men's Black Quilted Winter Jacket is a lightweight puffer jacket designed for everyday winter comfort. It features premium quilted insulation for warmth without bulk, a stand collar for wind protection, full zip closure, and practical side pockets. Made with nylon outer and inner lining, it's ideal for casual wear, office commutes, and travel.",
+    category: "winter jacket",
+    tag: "jacket",
+    originalPrice: 3999,
+    discountPrice: 899,
+    images: [
+      "https://m.media-amazon.com/images/I/81lcQK+MYQL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/61y8B9lRVBL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/71jUIHyNpxL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/51V8gT-pSbL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/71t23ZuM7tL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/715Ngh20JML._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/71xEtO4PemL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+    ],
+
+    amazonLink: "https://link.amazon/B0bqKPt8I",
+    rating: 3.8,
+
+    topHighlights: [
+      "Lightweight quilting traps warmth without heavy bulk",
+      "Stand collar shields neck from cold wind",
+      "Flexible tailoring lets you move freely all day"
+    ],
+
+    aboutItem: [
+      "LIGHTWEIGHT WARMTH WITHOUT BULK: Premium quilted insulation helps trap body heat while staying lightweight, making it ideal for everyday winter wear without feeling heavy.",
+      "DESIGNED TO MOVE: Smartly tailored fit with flexible construction allows easy movement, perfect for daily commute, travel, and outdoor use.",
+      "PRACTICAL & FUNCTIONAL DETAILS: Features a full front zipper, stand collar for wind protection, side pockets for essentials, and an inner welt pocket for added utility.",
+      "ALL-DAY COMFORT & SOFT FEEL: Smooth inner lining with breathable fabric ensures comfort even during long hours of wear.",
+      "VERSATILE WINTER STYLE: Perfect for casual wear, office commute, travel, and light outdoor activities. Pairs easily with jeans, chinos, or winter layers."
+    ],
+
+    additionalInformation: {
+      Manufacturer: "A-41-487-31, GROUND FLOOR, SHOKEEN COMPLEX, OPPOSITE RAVI DASS MANDIR, PEERA GARHI, Delhi, 110087, Maruti Enterprises",
+      Packer: "Maruti Enterprises, A-41-487-31, GROUND FLOOR, SHOKEEN COMPLEX, OPPOSITE RAVI DASS MANDIR, PEERA GARHI, Delhi, 110087",
+      "Item weight": "750 g",
+      "Item Dimensions LxWxH": "22 x 18 x 3 Centimeters",
+      "Net Quantity": "1.00 Count",
+      "Generic Name": "Men's Jacket",
+    },
+  },
+  {
+    id: 3,
+    title: "Carlington Analog Watches for Men with Leather Strap - CT 1050",
+    description:
+      "the Carlington Analog Watches for Men features a lightweight design that weighs just 52 grams — so light you'll barely notice it on your wrist.",
+    category: "Watch",
+    tag: "Wrist Watches",
+    originalPrice: 4999,
+    discountPrice: 998,
+    images: [
+      "https://m.media-amazon.com/images/I/81Csm5ua3DL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/61fSUCN0YpL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/61cBfiZ2orL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/61waALCe81L._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/719+rwt4CYL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
+
+    ],
+
+    amazonLink: "https://link.amazon/B0hm8CKF3",
+    rating: 4.0,
+
+    topHighlights: [
+      "Lightweight design won't weigh down your wrist",
+      "Scratch-resistant dial keeps it looking sharp",
+      "Works with casual and formal outfits alike"
+    ],
+
+    aboutItem: [
+      "DESIGN - This men's analog watch boasts a captivating design that exudes timeless style. Its simple yet sophisticated design ensures it remains a fashionable accessory for years to come. Embodying a never-ending quest for elegance, this watch is the perfect blend of contemporary and enduring fashion.",
+      "FEATURES - With a 47 mm dial width and a 125 mm strap length, this watch strikes the perfect balance between comfort and style. The round dial is protected by a hardened scratch-resistant design, ensuring durability and longevity. Crafted with an alloy case material, this watch showcases a reliable 3-hand analog quartz movement and a secure closure, offering both precision and convenience",
+      "STYLISH - Updated with modern stick indexes markers and complemented by premium leather strap, this men's watch exudes unparalleled style and sophistication. The stainless steel accents further enhance its overall appeal, creating a seamless blend of timeless charm and contemporary design. This model not only showcases accurate timekeeping but also serves as a durable and fashionable accessory for the modern man.",
+      "CARE INSTRUCTIONS - To maintain the pristine condition of your watch, simply wipe it with a soft cloth after every use. Store it in a flat box or a dedicated watch case to prevent accidental scratches. Keep the watch away from direct heat and exposure to strong reactive chemicals, ensuring its longevity and preserving its aesthetic appeal.",
+      "WARRANTY - Enjoy peace of mind with a 1-year warranty from the date of purchase. This warranty covers manufacturing defects, providing you with confidence in the quality and craftsmanship of your timepiece."
+    ],
+
+    additionalInformation: {
+      Manufacturer: "Carlington, Carlington india | 8100323453 | support@carlington.in",
+      Packer: "Carlington, India",
+      Importer: "Carlington india | 8100323453 | support@carlington.in",
+      "Item Dimensions LxWxH": "25 x 4.7 x 1.3 Centimeters",
+      "Included Components": "Battery",
+      "Net Quantity": "1.00 Count",
+      "Generic Name": "Casual Watch",
+    },
+  },
+
+
   {
     id: 4,
     title: "BRUTON Men's Adjustable Toe Ring Wedge Sandals | Buckle Strap Cushioned Wedge Footwear | Lightweight & Stylish Casual Slip-On Sandals, Travel & Outdoor Use",
@@ -229,51 +370,7 @@ export const products: Product[] = [
   //     "Generic Name": "Casual Watch",
   //   },
   // },
-  {
-    id: 3,
-    title: "Carlington Analog Watches for Men with Leather Strap - CT 1050",
-    description:
-      "the Carlington Analog Watches for Men features a lightweight design that weighs just 52 grams — so light you'll barely notice it on your wrist.",
-    category: "Watch",
-    tag: "Wrist Watches",
-    originalPrice: 4999,
-    discountPrice: 998,
-    images: [
-      "https://m.media-amazon.com/images/I/81Csm5ua3DL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
-      "https://m.media-amazon.com/images/I/61fSUCN0YpL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
-      "https://m.media-amazon.com/images/I/61cBfiZ2orL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
-      "https://m.media-amazon.com/images/I/61waALCe81L._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
-      "https://m.media-amazon.com/images/I/719+rwt4CYL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
 
-    ],
-
-    amazonLink: "https://link.amazon/B0hm8CKF3",
-    rating: 4.0,
-
-    topHighlights: [
-      "Lightweight design won't weigh down your wrist",
-      "Scratch-resistant dial keeps it looking sharp",
-      "Works with casual and formal outfits alike"
-    ],
-
-    aboutItem: [
-      "DESIGN - This men's analog watch boasts a captivating design that exudes timeless style. Its simple yet sophisticated design ensures it remains a fashionable accessory for years to come. Embodying a never-ending quest for elegance, this watch is the perfect blend of contemporary and enduring fashion.",
-      "FEATURES - With a 47 mm dial width and a 125 mm strap length, this watch strikes the perfect balance between comfort and style. The round dial is protected by a hardened scratch-resistant design, ensuring durability and longevity. Crafted with an alloy case material, this watch showcases a reliable 3-hand analog quartz movement and a secure closure, offering both precision and convenience",
-      "STYLISH - Updated with modern stick indexes markers and complemented by premium leather strap, this men's watch exudes unparalleled style and sophistication. The stainless steel accents further enhance its overall appeal, creating a seamless blend of timeless charm and contemporary design. This model not only showcases accurate timekeeping but also serves as a durable and fashionable accessory for the modern man.",
-      "CARE INSTRUCTIONS - To maintain the pristine condition of your watch, simply wipe it with a soft cloth after every use. Store it in a flat box or a dedicated watch case to prevent accidental scratches. Keep the watch away from direct heat and exposure to strong reactive chemicals, ensuring its longevity and preserving its aesthetic appeal.",
-      "WARRANTY - Enjoy peace of mind with a 1-year warranty from the date of purchase. This warranty covers manufacturing defects, providing you with confidence in the quality and craftsmanship of your timepiece."
-    ],
-
-    additionalInformation: {
-      Manufacturer: "Carlington, Carlington india | 8100323453 | support@carlington.in",
-      Packer: "Carlington, India",
-      Importer: "Carlington india | 8100323453 | support@carlington.in",
-      "Item Dimensions LxWxH": "25 x 4.7 x 1.3 Centimeters",
-      "Included Components": "Battery",
-      "Net Quantity": "1.00 Count",
-      "Generic Name": "Casual Watch",
-    },
-  },
 
   {
     id: 7,
@@ -284,10 +381,10 @@ export const products: Product[] = [
     originalPrice: 4999,
     discountPrice: 779,
     images: [
-        "https://m.media-amazon.com/images/I/71bzGBvAlZL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
-        "https://m.media-amazon.com/images/I/516xx1McoDL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
-        "https://m.media-amazon.com/images/I/51sZdwkcdvL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
-        "https://m.media-amazon.com/images/I/511E3OdMu6L._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock"
+      "https://m.media-amazon.com/images/I/71bzGBvAlZL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/516xx1McoDL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/51sZdwkcdvL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/511E3OdMu6L._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock"
     ],
 
     amazonLink: "https://link.amazon/B02hcvsbT",
@@ -305,19 +402,69 @@ export const products: Product[] = [
       "Multi Pocket Utility Design Designed with multiple cargo pockets and side pockets, these multi pocket cargo pants for men offer convenient storage for essentials like mobile phone, wallet, keys, and gadgets, making them practical utility cargo trousers for men.",
       "Perfect for Outdoor & Casual Wear These cargo trousers for men stylish are perfect for trekking, hiking, biking, travel, gym wear, college wear, streetwear fashion, and daily casual wear, giving you both style and functionality.",
       "Easy to Style Everyday Outfit Pair these mens cargo pants stylish casual with t-shirts, hoodies, sweatshirts, polo shirts, or sneakers to create a modern streetwear look. A must-have fashion cargo pant for men for every wardrobe."
-     ],
+    ],
 
     additionalInformation: {
       Manufacturer: "KALAMIXA LLP, KALAMIXA LLP",
       Packer: "KALAMIXA LLP",
       Importer: "KALAMIXA LLP",
-      "Item weight":"300 g",
+      "Item weight": "300 g",
       "Item Dimensions LxWxH": "20 x 18 x 2 Centimeters",
       "Net Quantity": "1.00 Count",
       "Generic Name": "Work Utility Pants",
     },
   },
 
+  // {
+  //   id: 10,
+  //   title: "Ben Martin Boys Puffer Jacket | Black Quilted Padded Stylish Winter Jacket for Kids | Stand Collar, Zipper Pockets, Lightweight Warm Casual & Daily Wear Jacket",
+  //   description: "The Ben Martin Boys Puffer Jacket is made of Nylon with a Polyester lining. The nylon outer material is windproof and pill-resistant, making it durable for active kids while the polyester lining provides comfort and warmth.",
+  //   category: "jacket",
+  //   tag: "stylish jacket",
+  //   originalPrice: 3999,
+  //   discountPrice: 899,
+  //   images: [
+  //     "https://m.media-amazon.com/images/I/91tXoQt10nL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+  //     "https://m.media-amazon.com/images/I/71jbAESo-PL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+  //     "https://m.media-amazon.com/images/I/71bMH2l5e5L._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+  //     "https://m.media-amazon.com/images/I/81KJTylXZaL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+  //     "https://m.media-amazon.com/images/I/81s9kTtkzDL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock"
+  //   ],
+
+  //   amazonLink: "https://link.amazon/B08S3Clsd",
+  //   rating: 4.0,
+
+  //   topHighlights: [
+  //     "Material composition - Nylon",
+  //     "Style - A-Line Coat",
+  //     "Fit type - Regular",
+  //     "Length - Standard Length",
+  //     "Care instructions - Machine Wash",
+  //     "Country of Origin - India"
+  //   ],
+
+  //   aboutItem: [
+  //     "BOYS PUFFER QUILTED JACKET FOR WINTER: Horizontal quilted padding keeps your child warm in high winter and cold weather without feeling bulky. A lightweight padded jacket for boys that allows free movement all day, from school to play time.",
+  //     "STAND COLLAR JACKET WITHOUT HOOD: The high neck stand collar protects the neck from cold wind. A neat, stylish black jacket without hoodie, so it looks sharp for school, daily wear and family functions.",
+  //     "SMOOTH FRONT ZIPPER & 2 SIDE ZIPPER POCKETS: The full-length zipper is smooth and easy for kids to open and close. Two zipper side pockets keep small items safe and keep cold hands warm.",
+  //     "ELASTIC CUFFS & INNER POCKET: Stretchable cuffs seal out cold air and keep sleeves in place. The inner pocket holds a phone, school ID or small essentials safely.",
+  //     "DAILY WEAR, SCHOOL & PARTY STYLE FOR 6-14 YEARS: The classic black colour matches jeans, t-shirts, hoodies and sweaters. A regular fit winter jacket for boys and teen boys, suitable for school, travel, casual outings, parties and winter days. Please check the size chart before ordering."
+  //   ],
+
+  //   additionalInformation: {
+  //     "Material": "Nylon",
+  //     "Style": "A-Line Coat",
+  //     "Fit type": "Regular",
+  //     Length: "Standard Length",
+  //     "Care instructions": "Machine Wash",
+  //     Manufacturer: "Maruti Enterprises",
+  //     Packer: "Maruti Enterprises, A-41-487-31, GROUND FLOOR, SHOKEEN COMPLEX, OPPOSITE RAVI DASS MANDIR, PEERA GARHI, Delhi, 110087",
+  //     "Item weight": "250 g",
+  //     "Item Dimensions LxWxH": "22 x 18 x 3 Centimeters",
+  //     "Net Quantity": "1.00 Count",
+  //     "Generic Name": "Puffer Quilted Jacket",
+  //   },
+  // },
 
 
   // {

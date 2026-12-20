@@ -87,49 +87,52 @@ export const metadata: Metadata = {
 // };
 
 //  {
-//     id: 7,
-//     title: "Men's Cotton Cargo Pants | Stylish Casual Trousers for Men | Relaxed Fit Multi Pocket Cargo Trousers | Drawstring Waist Pant | Comfortable Lower for Men",
-//     description:
-//       "", category: "pants",
-//     tag: "Casual Trousers",
-//     originalPrice: 4999,
-//     discountPrice: 779,
+//     id: 11,
+//     title: "Ben Martin Men’s Black Quilted Winter Jackets || Lightweight Puffer Jacket for Men || Full Sleeve Stand Collar Jacket:s || Warm & Comfortable Winter Wear || Casual & Travel Jacket' for Men'",
+//     description: "The Ben Martin Men's Black Quilted Winter Jacket is a lightweight puffer jacket designed for everyday winter comfort. It features premium quilted insulation for warmth without bulk, a stand collar for wind protection, full zip closure, and practical side pockets. Made with nylon outer and inner lining, it's ideal for casual wear, office commutes, and travel.",
+//     category: "winter jacket",
+//     tag: "jacket",
+//     originalPrice: 3999,
+//     discountPrice: 899,
 //     images: [
-//         "https://m.media-amazon.com/images/I/71bzGBvAlZL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
-//         "https://m.media-amazon.com/images/I/516xx1McoDL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
-//         "https://m.media-amazon.com/images/I/51sZdwkcdvL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
-//         "https://m.media-amazon.com/images/I/511E3OdMu6L._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock"
+//       "https://m.media-amazon.com/images/I/81lcQK+MYQL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+//       "https://m.media-amazon.com/images/I/61y8B9lRVBL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+//       "https://m.media-amazon.com/images/I/71jUIHyNpxL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+//       "https://m.media-amazon.com/images/I/51V8gT-pSbL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+//       "https://m.media-amazon.com/images/I/71t23ZuM7tL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+//       "https://m.media-amazon.com/images/I/715Ngh20JML._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+//       "https://m.media-amazon.com/images/I/71xEtO4PemL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
 //     ],
 
-//     amazonLink: "https://link.amazon/B02hcvsbT",
-//     rating: 3.7,
+//     amazonLink: "https://link.amazon/B0bqKPt8I",
+//     rating: 3.8,
 
 //     topHighlights: [
-//       "Multiple pockets hold phone, wallet, keys all at once",
-//       "Soft breathable cotton keeps you comfortable all day",
-//       "Drawstring waist adjusts for a personalized fit"
+//       "Lightweight quilting traps warmth without heavy bulk",
+//       "Stand collar shields neck from cold wind",
+//       "Flexible tailoring lets you move freely all day"
 //     ],
 
 //     aboutItem: [
-//       "Cargo For Men || Cotton Cargo Pant || Drawstring Waist Pant || Men Cargo || Men Cargo Pants || Men Cargo Pants Cotton || Cargos for Men",
-//       "Premium Comfortable Fabric Crafted from soft breathable cotton fabric, these mens cargo trousers casual wear provide superior comfort and durability. Ideal for daily wear, travel, outdoor activities, trekking, and casual lifestyle wear.",
-//       "Multi Pocket Utility Design Designed with multiple cargo pockets and side pockets, these multi pocket cargo pants for men offer convenient storage for essentials like mobile phone, wallet, keys, and gadgets, making them practical utility cargo trousers for men.",
-//       "Perfect for Outdoor & Casual Wear These cargo trousers for men stylish are perfect for trekking, hiking, biking, travel, gym wear, college wear, streetwear fashion, and daily casual wear, giving you both style and functionality.",
-//       "Easy to Style Everyday Outfit Pair these mens cargo pants stylish casual with t-shirts, hoodies, sweatshirts, polo shirts, or sneakers to create a modern streetwear look. A must-have fashion cargo pant for men for every wardrobe."
-//      ],
+//       "LIGHTWEIGHT WARMTH WITHOUT BULK: Premium quilted insulation helps trap body heat while staying lightweight, making it ideal for everyday winter wear without feeling heavy.",
+//       "DESIGNED TO MOVE: Smartly tailored fit with flexible construction allows easy movement, perfect for daily commute, travel, and outdoor use.",
+//       "PRACTICAL & FUNCTIONAL DETAILS: Features a full front zipper, stand collar for wind protection, side pockets for essentials, and an inner welt pocket for added utility.",
+//       "ALL-DAY COMFORT & SOFT FEEL: Smooth inner lining with breathable fabric ensures comfort even during long hours of wear.",
+//       "VERSATILE WINTER STYLE: Perfect for casual wear, office commute, travel, and light outdoor activities. Pairs easily with jeans, chinos, or winter layers."  
+//     ],
 
 //     additionalInformation: {
-//       Manufacturer: "KALAMIXA LLP, KALAMIXA LLP",
-//       Packer: "KALAMIXA LLP",
-//       Importer: "KALAMIXA LLP",
-//       "Item weight":"300 g",
-//       "Item Dimensions LxWxH": "20 x 18 x 2 Centimeters",
+//       Manufacturer: "A-41-487-31, GROUND FLOOR, SHOKEEN COMPLEX, OPPOSITE RAVI DASS MANDIR, PEERA GARHI, Delhi, 110087, Maruti Enterprises",
+//       Packer: "Maruti Enterprises, A-41-487-31, GROUND FLOOR, SHOKEEN COMPLEX, OPPOSITE RAVI DASS MANDIR, PEERA GARHI, Delhi, 110087",
+//       "Item weight": "750 g",
+//       "Item Dimensions LxWxH": "22 x 18 x 3 Centimeters",
 //       "Net Quantity": "1.00 Count",
-//       "Generic Name": "Work Utility Pants",
+//       "Generic Name": "Men's Jacket",
 //     },
 //   },
 
 const products = [
+  //hoodies
   {
     title: "Hoodies",
     images: ["https://m.media-amazon.com/images/I/61B1CWAWgZL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock", "https://m.media-amazon.com/images/I/5178sWNc0zL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock", "https://m.media-amazon.com/images/I/51KbuaihtqL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock"],
@@ -138,6 +141,7 @@ const products = [
     price: "649",
     affiliateUrl: "https://link.amazon/B0g62kssx"
   },
+  //shoes
   {
     title: "stylish shoes",
     images: ["https://m.media-amazon.com/images/I/91uCsPDVBEL._AC_AIweblab1392912,T4_FMavif_SF1042.5,868.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
@@ -149,6 +153,7 @@ const products = [
     price: " 491",
     affiliateUrl: "https://link.amazon/B0ivMYyOO"
   },
+  //pant
   {
     title: "Men's Cotton Ccargo Pants",
     images: [
@@ -162,6 +167,68 @@ const products = [
     brand: "KALAMIXA LLP",
     price: "779",
     affiliateUrl: "https://link.amazon/B02hcvsbT"
+  },
+  //jacket child
+  {
+    title: "Boys winter Jacket",
+    images: [
+      "https://m.media-amazon.com/images/I/91tXoQt10nL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/71jbAESo-PL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/71bMH2l5e5L._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/81KJTylXZaL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/81s9kTtkzDL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock"
+    ],
+    shortDescription: "The Ben Martin Boys Puffer Jacket is made of Nylon with a Polyester lining. The nylon outer material is windproof and pill-resistant, making it durable for active kids while the polyester lining provides comfort and warmth.",
+    brand: "Maruti Enterprises",
+    price: "899",
+    affiliateUrl: "https://link.amazon/B0eCdmfnY"
+  },
+  //jacket men
+  {
+    title: "Boys winter Jacket",
+    images: [
+      "https://m.media-amazon.com/images/I/81lcQK+MYQL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/61y8B9lRVBL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/71jUIHyNpxL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/51V8gT-pSbL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/71t23ZuM7tL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/715Ngh20JML._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/71xEtO4PemL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+    ],
+    shortDescription: "The Ben Martin Men's Black Quilted Winter Jacket is a lightweight puffer jacket designed for everyday winter comfort. It features premium quilted insulation for warmth without bulk, a stand collar for wind protection, full zip closure, and practical side pockets. Made with nylon outer and inner lining, it's ideal for casual wear, office commutes, and travel.",
+    brand: "Maruti Enterprises",
+    price: "899",
+    affiliateUrl: "https://link.amazon/B0eGuTojy"
+  },
+  //watch
+  {
+    title: "watches for men",
+    images: [
+      "https://m.media-amazon.com/images/I/81Csm5ua3DL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/61cBfiZ2orL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/61waALCe81L._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/61fSUCN0YpL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/71qGX3frMEL._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/61Rx92u-k1L._AC_AIweblab1392912,T4_FMavif_SF1018.5,1018.5_PQ65_.jpg?aicid=detailPage-mediaBlock"
+    ],
+    shortDescription: "the Carlington Analog Watches for Men features a lightweight design that weighs just 52 grams — so light you'll barely notice it on your wrist.",
+    brand: "Carlington, Carlington india",
+    price: "998",
+    affiliateUrl: "https://link.amazon/B0d397gxR"
+  },
+  //shirt
+  {
+    title: "Men's Checked Casual Shirt",
+    images: [
+      "https://m.media-amazon.com/images/I/81vvzhorxpL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/81lM8rmuKlL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/715ZrVbi90L._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock",
+      "https://m.media-amazon.com/images/I/81i294cuskL._AC_AIweblab1392912,T4_FMavif_SF1018.5,849.0_PQ65_.jpg?aicid=detailPage-mediaBlock"
+    ],
+    shortDescription: "The MADHAVISTA Men's Cotton Blend Checked Casual Shirt is a versatile everyday shirt crafted from soft cotton blend fabric with a timeless checked pattern. It features a button-down collar, chest pocket, and regular fit that works effortlessly with jeans or trousers for casual or smart-casual occasions.",
+    brand: "THE SDP FAB, THE SDP FAB",
+    price: "499",
+    affiliateUrl: "https://link.amazon/B09sgLnjM"
   },
 ]
 
